@@ -663,3 +663,7 @@ You are ready to continue when you can create, edit, and delete an item, explain
 <p align="right"><a href="054-error-boundaries-and-recovery-ui.md">Next: Error boundaries and recovery UI</a></p>
 
 <hr clear="all">
+
+## References
+
+- [React: Responding to Events](https://react.dev/learn/responding-to-events)

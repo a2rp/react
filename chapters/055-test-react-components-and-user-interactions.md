@@ -286,3 +286,7 @@ You are ready to continue when you can write a test that starts with an accessib
 <p align="right"><a href="056-accessibility-essentials-for-react.md">Next: Accessibility essentials for React</a></p>
 
 <hr clear="all">
+
+## References
+
+- [React: Testing](https://react.dev/learn)

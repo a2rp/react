@@ -358,3 +358,7 @@ You are ready to continue when you can place a boundary around a feature, descri
 <p align="right"><a href="055-test-react-components-and-user-interactions.md">Next: Test React components and user interactions</a></p>
 
 <hr clear="all">
+
+## References
+
+- [React Component: Catching rendering errors](https://react.dev/reference/react/Component#catching-rendering-errors-with-an-error-boundary)

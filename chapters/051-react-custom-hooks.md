@@ -231,3 +231,7 @@ The name makes Hook usage recognizable to React developers and lint tooling, whi
 <p align="right"><a href="052-fetch-api-data-in-react.md">Next: Fetch API Data in React</a></p>
 
 <hr clear="all">
+
+## References
+
+- [React: Reusing Logic with Custom Hooks](https://react.dev/learn/reusing-logic-with-custom-hooks)

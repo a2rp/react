@@ -424,3 +424,7 @@ No. A normal `fetch()` started inside an Effect does not suspend. This example u
 <p align="right"><a href="053-send-data-to-apis-in-react.md">Next: Send data to APIs in React</a></p>
 
 <hr clear="all">
+
+## References
+
+- [React: Synchronizing with Effects](https://react.dev/learn/synchronizing-with-effects)

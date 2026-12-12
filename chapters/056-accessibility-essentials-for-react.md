@@ -573,3 +573,7 @@ You are ready to continue when you can build a small form with visible labels, u
 <p align="right"><a href="057-react-actions-for-forms-and-pending-ui.md">Next: React Actions for forms and pending UI</a></p>
 
 <hr clear="all">
+
+## References
+
+- [React: Accessibility](https://react.dev/learn#accessibility)

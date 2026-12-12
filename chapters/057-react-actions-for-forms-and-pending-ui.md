@@ -450,3 +450,7 @@ You are ready to continue when you can use an Action for a form, show its pendin
 <p align="right"><a href="./">More chapters</a></p>
 
 <hr clear="all">
+
+## References
+
+- [React useActionState](https://react.dev/reference/react/useActionState)
