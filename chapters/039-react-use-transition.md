@@ -460,3 +460,7 @@ React can keep the current committed view visible while it prepares the lower-pr
 <p align="right"><a href="040-forwarding-refs-in-react.md">Next: Forward Refs to React Components</a></p>
 
 <hr clear="all">
+
+## References
+
+- [React useTransition](https://react.dev/reference/react/useTransition)

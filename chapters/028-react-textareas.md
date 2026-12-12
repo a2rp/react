@@ -244,3 +244,7 @@ You can now build a multiline field that stays in sync with React and gives clea
 <p align="right"><a href="029-select-fields-in-react.md">Next: Select Fields in React</a></p>
 
 <hr clear="all">
+
+## References
+
+- [React: Sharing state between components](https://react.dev/learn/sharing-state-between-components)

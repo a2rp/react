@@ -263,3 +263,7 @@ No. Calculate ordinary values during rendering. Consider memoization only when t
 <p align="right"><a href="044-react-use-state.md">Next: Manage Component State with useState</a></p>
 
 <hr clear="all">
+
+## References
+
+- [React: Built-in React Hooks](https://react.dev/reference/react/hooks)

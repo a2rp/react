@@ -324,3 +324,7 @@ No. Expose a ref only when a parent needs an imperative browser action. Prefer p
 <p align="right"><a href="041-higher-order-components-in-react.md">Next: Reuse UI with Higher-Order Components</a></p>
 
 <hr clear="all">
+
+## References
+
+- [React forwardRef](https://react.dev/reference/react/forwardRef)

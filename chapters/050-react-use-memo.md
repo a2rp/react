@@ -442,3 +442,7 @@ The small sample does not need it for speed. It demonstrates stable array identi
 <p align="right"><a href="051-react-custom-hooks.md">Next: Extract Reusable Logic with Custom Hooks</a></p>
 
 <hr clear="all">
+
+## References
+
+- [React useMemo](https://react.dev/reference/react/useMemo)

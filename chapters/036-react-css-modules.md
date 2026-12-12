@@ -374,3 +374,7 @@ You can now keep component styles local while continuing to write regular CSS. U
 <p align="right"><a href="037-css-in-js-with-styled-components.md">Next: CSS-in-JS with styled-components</a></p>
 
 <hr clear="all">
+
+## References
+
+- [Vite: CSS Modules](https://vite.dev/guide/features.html#css-modules)

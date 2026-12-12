@@ -244,3 +244,7 @@ You can now use radio groups for single-choice questions and keep each answer co
 <p align="right"><a href="033-react-portals.md">Next: React Portals</a></p>
 
 <hr clear="all">
+
+## References
+
+- [React: Managing state](https://react.dev/learn/managing-state)

@@ -295,3 +295,7 @@ You can now build a multi-field controlled form without writing a separate chang
 <p align="right"><a href="031-react-checkboxes.md">Next: React Checkboxes</a></p>
 
 <hr clear="all">
+
+## References
+
+- [React: Managing state](https://react.dev/learn/managing-state)

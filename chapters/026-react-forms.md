@@ -291,3 +291,7 @@ You can now build a basic form whose values React controls, respond to submissio
 <p align="right"><a href="027-submit-forms-in-react.md">Next: Submit Forms in React</a></p>
 
 <hr clear="all">
+
+## References
+
+- [React: Managing state](https://react.dev/learn/managing-state)

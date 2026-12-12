@@ -493,3 +493,7 @@ No. The current render still has its current state snapshot. React uses the redu
 <p align="right"><a href="049-react-use-callback.md">Next: Keep Callback Props Stable with useCallback</a></p>
 
 <hr clear="all">
+
+## References
+
+- [React useReducer](https://react.dev/reference/react/useReducer)

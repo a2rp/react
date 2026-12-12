@@ -554,3 +554,7 @@ You can now give a React app shareable page URLs, keep common layout across page
 <p align="right"><a href="039-react-use-transition.md">Next: Keep React Interfaces Responsive with useTransition</a></p>
 
 <hr clear="all">
+
+## References
+
+- [React Router documentation](https://reactrouter.com/start/framework/installation)

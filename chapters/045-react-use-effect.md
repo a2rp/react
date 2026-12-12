@@ -242,3 +242,7 @@ Stop or undo what setup started: clear a timer, remove a listener, unsubscribe, 
 <p align="right"><a href="046-react-use-context.md">Next: Share Values with Context using useContext</a></p>
 
 <hr clear="all">
+
+## References
+
+- [React useEffect](https://react.dev/reference/react/useEffect)

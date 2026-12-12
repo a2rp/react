@@ -315,3 +315,7 @@ You can now defer code for a feature until a person needs it and provide a clear
 <p align="right"><a href="035-styling-react-components-with-css.md">Next: Styling React Components with CSS</a></p>
 
 <hr clear="all">
+
+## References
+
+- [React Suspense](https://react.dev/reference/react/Suspense)

@@ -311,3 +311,7 @@ You can now build single and multiple checkbox controls that stay in sync with R
 <p align="right"><a href="032-react-radio-buttons.md">Next: React Radio Buttons</a></p>
 
 <hr clear="all">
+
+## References
+
+- [React: Choosing the State Structure](https://react.dev/learn/choosing-the-state-structure)

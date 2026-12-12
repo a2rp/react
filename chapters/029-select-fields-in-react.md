@@ -317,3 +317,7 @@ You can now use select fields for single and multiple choices, connect the curre
 <p align="right"><a href="030-managing-multiple-form-inputs.md">Next: Managing Multiple Form Inputs</a></p>
 
 <hr clear="all">
+
+## References
+
+- [React: Sharing state between components](https://react.dev/learn/sharing-state-between-components)

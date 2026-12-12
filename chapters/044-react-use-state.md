@@ -396,3 +396,7 @@ Do not mutate state arrays. Return a new array using methods such as `map`, `fil
 <p align="right"><a href="045-react-use-effect.md">Next: Synchronize with External Systems using useEffect</a></p>
 
 <hr clear="all">
+
+## References
+
+- [React useState](https://react.dev/reference/react/useState)

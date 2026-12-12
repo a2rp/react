@@ -257,3 +257,7 @@ Use a ref when an event handler needs to remember a value and changing it should
 <p align="right"><a href="048-react-use-reducer.md">Next: Manage Related State with useReducer</a></p>
 
 <hr clear="all">
+
+## References
+
+- [React useRef](https://react.dev/reference/react/useRef)

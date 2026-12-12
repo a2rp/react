@@ -411,3 +411,7 @@ You can now build a small interface with styled-components and decide whether co
 <p align="right"><a href="038-react-router.md">Next: React Router in a React App</a></p>
 
 <hr clear="all">
+
+## References
+
+- [styled-components documentation](https://styled-components.com/docs)

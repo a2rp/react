@@ -379,3 +379,7 @@ Only when a shared value is needed across a subtree and passing it through inter
 <p align="right"><a href="047-react-use-ref.md">Next: Store DOM References and Values with useRef</a></p>
 
 <hr clear="all">
+
+## References
+
+- [React useContext](https://react.dev/reference/react/useContext)

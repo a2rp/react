@@ -229,3 +229,7 @@ You can now trace a form submission from browser validation through React's hand
 <p align="right"><a href="028-react-textareas.md">Next: React Textareas</a></p>
 
 <hr clear="all">
+
+## References
+
+- [React: Responding to Events](https://react.dev/learn/responding-to-events)

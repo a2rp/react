@@ -393,3 +393,7 @@ No. Use it when stable identity helps a memoized child or another Hook, and when
 <p align="right"><a href="050-react-use-memo.md">Next: Cache Calculated Values with useMemo</a></p>
 
 <hr clear="all">
+
+## References
+
+- [React useCallback](https://react.dev/reference/react/useCallback)

@@ -471,3 +471,7 @@ You can now style an interface with regular CSS, connect those rules to React st
 <p align="right"><a href="036-react-css-modules.md">Next: CSS Modules in React</a></p>
 
 <hr clear="all">
+
+## References
+
+- [React: Adding Styles](https://react.dev/learn#adding-styles)

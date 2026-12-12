@@ -262,3 +262,7 @@ You can now place floating interface elements outside a clipped layout without s
 <p align="right"><a href="034-react-suspense.md">Next: React Suspense</a></p>
 
 <hr clear="all">
+
+## References
+
+- [React createPortal](https://react.dev/reference/react-dom/createPortal)

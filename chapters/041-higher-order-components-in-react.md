@@ -377,3 +377,7 @@ When components need to share stateful logic but should keep their own markup an
 <p align="right"><a href="042-react-sass-styling.md">Next: Style React Components with Sass</a></p>
 
 <hr clear="all">
+
+## References
+
+- [React: Reusing Logic with Custom Hooks](https://react.dev/learn/reusing-logic-with-custom-hooks)

@@ -330,3 +330,7 @@ No. Use plain CSS when it stays easy to maintain. Add Sass when variables, modul
 <p align="right"><a href="043-introduction-to-react-hooks.md">Next: Introducing React Hooks</a></p>
 
 <hr clear="all">
+
+## References
+
+- [Sass documentation](https://sass-lang.com/documentation/)
