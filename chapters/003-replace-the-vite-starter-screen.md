@@ -527,3 +527,7 @@ A good next step is to trace how the browser HTML container, the entry file, and
 <p align="right"><a href="004-render-html-with-react.md">Next: Render HTML with React</a></p>
 
 <hr clear="all">
+
+## References
+
+- [Vite guide](https://vite.dev/guide/)

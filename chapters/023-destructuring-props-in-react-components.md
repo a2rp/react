@@ -326,3 +326,7 @@ You can now choose a clear destructuring style for a component and build wrapper
 <p align="right"><a href="024-using-children-in-react-components.md">Next: Using Children in React Components</a></p>
 
 <hr clear="all">
+
+## References
+
+- [React: Passing Props to a Component](https://react.dev/learn/passing-props-to-a-component)

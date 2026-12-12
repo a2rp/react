@@ -229,3 +229,7 @@ You can now update a React project with a staged process and verify each change.
 <p align="right"><a href="006-javascript-patterns-for-react.md">Next: JavaScript Patterns You Will Use in React</a></p>
 
 <hr clear="all">
+
+## References
+
+- [React: Upgrade guide](https://react.dev/blog)

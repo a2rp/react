@@ -331,3 +331,7 @@ With the environment ready, the next lessons can focus on building and connectin
 <p align="right"><a href="003-replace-the-vite-starter-screen.md">Next: Replace the Vite Starter Screen</a></p>
 
 <hr clear="all">
+
+## References
+
+- [React: Creating a React app](https://react.dev/learn/creating-a-react-app)

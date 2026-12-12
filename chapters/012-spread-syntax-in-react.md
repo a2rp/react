@@ -420,3 +420,7 @@ You can now use spread deliberately to combine data, update React state, and pas
 <p align="right"><a href="013-javascript-modules-in-react.md">Next: JavaScript Modules in React</a></p>
 
 <hr clear="all">
+
+## References
+
+- [MDN: Spread syntax](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax)

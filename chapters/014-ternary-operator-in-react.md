@@ -297,3 +297,7 @@ You can now choose between conditional UI results while keeping the logic easy t
 <p align="right"><a href="015-template-literals-in-react.md">Next: Template Literals in React</a></p>
 
 <hr clear="all">
+
+## References
+
+- [MDN: Conditional operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Conditional_operator)

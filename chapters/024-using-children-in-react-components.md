@@ -280,3 +280,7 @@ You can now build wrappers that provide a consistent structure while allowing ea
 <p align="right"><a href="025-handling-events-in-react.md">Next: Handling Events in React</a></p>
 
 <hr clear="all">
+
+## References
+
+- [React: Passing Props to a Component](https://react.dev/learn/passing-props-to-a-component)

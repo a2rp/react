@@ -288,3 +288,7 @@ You now know how a React screen reaches the browser. Next, learn how to upgrade 
 <p align="right"><a href="005-upgrade-a-react-app.md">Next: Upgrade React to Version 19</a></p>
 
 <hr clear="all">
+
+## References
+
+- [React: Writing markup with JSX](https://react.dev/learn/writing-markup-with-jsx)

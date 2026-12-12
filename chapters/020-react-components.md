@@ -306,3 +306,7 @@ You can now break a page into components and reuse one layout for many data item
 <p align="right"><a href="021-react-class-components-and-lifecycle.md">Next: React Class Components and Lifecycle</a></p>
 
 <hr clear="all">
+
+## References
+
+- [React: Your First Component](https://react.dev/learn/your-first-component)

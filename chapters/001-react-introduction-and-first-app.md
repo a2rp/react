@@ -573,3 +573,7 @@ The next chapter will set up a local React development environment and explain t
 <hr clear="all">
 
 ---
+
+## References
+
+- [React: Quick Start](https://react.dev/learn)

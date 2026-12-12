@@ -302,3 +302,7 @@ You can now build one component that renders different data, keep state with the
 <p align="right"><a href="023-destructuring-props-in-react-components.md">Next: Destructuring Props in React Components</a></p>
 
 <hr clear="all">
+
+## References
+
+- [React: Passing Props to a Component](https://react.dev/learn/passing-props-to-a-component)

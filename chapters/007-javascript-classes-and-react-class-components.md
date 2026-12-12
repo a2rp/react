@@ -357,3 +357,7 @@ You can now read the class syntax used by older React components and identify ho
 <p align="right"><a href="008-arrow-functions-in-react.md">Next: Arrow Functions in React</a></p>
 
 <hr clear="all">
+
+## References
+
+- [React: Component and Props](https://react.dev/reference/react/Component)

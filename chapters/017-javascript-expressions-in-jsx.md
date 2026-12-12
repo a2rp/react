@@ -344,3 +344,7 @@ You can now connect changing JavaScript data to JSX and choose expressions that 
 <p align="right"><a href="018-jsx-attributes-in-react.md">Next: JSX Attributes in React</a></p>
 
 <hr clear="all">
+
+## References
+
+- [React: JavaScript in JSX with curly braces](https://react.dev/learn/javascript-in-jsx-with-curly-braces)

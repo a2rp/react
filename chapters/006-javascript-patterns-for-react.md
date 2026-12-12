@@ -593,3 +593,7 @@ You can now recognize and use the JavaScript patterns found in everyday React co
 <p align="right"><a href="007-javascript-classes-and-react-class-components.md">Next: JavaScript Classes and React Class Components</a></p>
 
 <hr clear="all">
+
+## References
+
+- [MDN: JavaScript guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)

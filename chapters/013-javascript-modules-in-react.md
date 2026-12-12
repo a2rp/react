@@ -313,3 +313,7 @@ You can now divide a small React feature into modules and follow how its values 
 <p align="right"><a href="014-ternary-operator-in-react.md">Next: Ternary Operator in React</a></p>
 
 <hr clear="all">
+
+## References
+
+- [MDN: JavaScript modules](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules)

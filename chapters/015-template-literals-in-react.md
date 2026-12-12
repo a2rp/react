@@ -245,3 +245,7 @@ You can now create readable dynamic strings for React interfaces and choose when
 <p align="right"><a href="016-jsx-in-react.md">Next: JSX in React</a></p>
 
 <hr clear="all">
+
+## References
+
+- [MDN: Template literals](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals)

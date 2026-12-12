@@ -380,3 +380,7 @@ You can now render data-driven lists and choose keys that help React preserve ea
 <p align="right"><a href="011-javascript-destructuring-in-react.md">Next: JavaScript Destructuring in React</a></p>
 
 <hr clear="all">
+
+## References
+
+- [React: Rendering Lists](https://react.dev/learn/rendering-lists)

@@ -376,3 +376,7 @@ You can now write a valid JSX screen, connect it to data, and identify the commo
 <p align="right"><a href="017-javascript-expressions-in-jsx.md">Next: JavaScript Expressions in JSX</a></p>
 
 <hr clear="all">
+
+## References
+
+- [React: Writing markup with JSX](https://react.dev/learn/writing-markup-with-jsx)

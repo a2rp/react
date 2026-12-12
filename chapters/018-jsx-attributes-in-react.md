@@ -316,3 +316,7 @@ You can now configure JSX elements with correct values and names, and verify tha
 <p align="right"><a href="019-conditional-rendering-in-react.md">Next: Conditional Rendering in React</a></p>
 
 <hr clear="all">
+
+## References
+
+- [React: Writing markup with JSX](https://react.dev/learn/writing-markup-with-jsx)

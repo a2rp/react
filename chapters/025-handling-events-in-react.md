@@ -379,3 +379,7 @@ You can now connect browser interactions to clear handlers and update a React in
 <p align="right"><a href="026-react-forms.md">Next: React Forms</a></p>
 
 <hr clear="all">
+
+## References
+
+- [React: Responding to Events](https://react.dev/learn/responding-to-events)

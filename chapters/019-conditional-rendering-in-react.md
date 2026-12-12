@@ -300,3 +300,7 @@ You can now choose a clear conditional pattern for fixed data or state. When an 
 <p align="right"><a href="020-react-components.md">Next: React Components</a></p>
 
 <hr clear="all">
+
+## References
+
+- [React: Conditional Rendering](https://react.dev/learn/conditional-rendering)

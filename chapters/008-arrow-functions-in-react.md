@@ -401,3 +401,7 @@ You can now choose an arrow function intentionally, read common React callback p
 <p align="right"><a href="009-javascript-variables-in-react.md">Next: JavaScript Variables in React</a></p>
 
 <hr clear="all">
+
+## References
+
+- [MDN: Arrow functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions)

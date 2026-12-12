@@ -277,3 +277,7 @@ You can now trace the lifecycle of an existing class component and safely mainta
 <p align="right"><a href="022-passing-props-to-react-components.md">Next: Passing Props to React Components</a></p>
 
 <hr clear="all">
+
+## References
+
+- [React Component reference](https://react.dev/reference/react/Component)

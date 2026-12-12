@@ -312,3 +312,7 @@ You can now read data and Hook results with clear local names, and handle option
 <p align="right"><a href="012-spread-syntax-in-react.md">Next: Spread Syntax in React</a></p>
 
 <hr clear="all">
+
+## References
+
+- [MDN: Destructuring assignment](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring)

@@ -351,3 +351,7 @@ You can now choose the right kind of variable for ordinary JavaScript and recogn
 <p align="right"><a href="010-rendering-lists-with-map-in-react.md">Next: Render Lists with map() in React</a></p>
 
 <hr clear="all">
+
+## References
+
+- [MDN: JavaScript declarations](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types)
