@@ -85,7 +85,9 @@ npm run build
 
 ## Deployment
 
-This project is not deployed yet, so it has no verified production URL.
+Production site: [https://react-foundations-playground.vercel.app](https://react-foundations-playground.vercel.app)
+
+The stable production domain is publicly reachable. Vercel Standard Protection keeps preview and unique deployment URLs protected.
 
 ## Repository paths
 

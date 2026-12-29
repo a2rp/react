@@ -109,7 +109,7 @@ An interactive one-page storefront preview for learning JSX, function components
 
 - Project folder: [projects/01-react-foundations-playground/](projects/01-react-foundations-playground/)
 - Project README: [projects/01-react-foundations-playground/README.md](projects/01-react-foundations-playground/README.md)
-- Production URL: Not deployed yet.
+- Production URL: [https://react-foundations-playground.vercel.app](https://react-foundations-playground.vercel.app)
 
 ![React Foundations Playground](projects/01-react-foundations-playground/screenshot.png)
 
