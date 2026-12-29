@@ -1,8 +1,8 @@
-﻿# React Notes
+﻿# React Notes and Projects
 
 A beginner-friendly guide to learning React through clear explanations, original examples, and short practice tasks. The 57 lessons move from the first React render to forms, hooks, data loading, testing, accessibility, and production concepts.
 
-This repository is for **learning notes and small examples**. Complete applications are kept separately so the lessons stay focused and easy to browse.
+This repository keeps the learning notes and complete practice apps together. The numbered lessons live in `chapters/`, and realistic React applications live in `projects/` so you can study a concept and then see related ideas working in a full interface.
 
 ## Start here
 
@@ -99,18 +99,39 @@ You do not need previous React experience. Basic JavaScript, HTML, and CSS will 
 
 Follow the chapters in order on your first pass. Later, use the course contents above to return to a particular topic. Focus on understanding how data changes and how that change updates the screen instead of memorizing every API.
 
+When you are ready to connect those ideas to an app, explore the projects below. Each app has its own README with the workflow, source map, local run commands, and screenshots.
+
+## Projects
+
+### 01 - React Foundations Playground
+
+An interactive one-page storefront preview for learning JSX, function components, props, children, composition, conditional rendering, events, and state. Save sample products, open their details, and use the in-app Project guide to find the source code behind each behavior.
+
+- Project folder: [projects/01-react-foundations-playground/](projects/01-react-foundations-playground/)
+- Project README: [projects/01-react-foundations-playground/README.md](projects/01-react-foundations-playground/README.md)
+- Production URL: Not deployed yet.
+
+![React Foundations Playground](projects/01-react-foundations-playground/screenshot.png)
+
+The screenshot shows the app overview and its first React concept examples.
+
 ## Repository layout
 
 ```text
-react-notes/
+react/
 ├── README.md
-└── chapters/
-    ├── 001-react-introduction-and-first-app.md
-    ├── 002-set-up-a-react-development-environment.md
-    └── ...
+├── chapters/
+│   ├── 001-react-introduction-and-first-app.md
+│   ├── 002-set-up-a-react-development-environment.md
+│   └── ...
+└── projects/
+    └── 01-react-foundations-playground/
+        ├── README.md
+        ├── screenshot.png
+        └── src/
 ```
 
-Each lesson is one numbered Markdown file under `chapters/`. Explanations, code examples, and small exercises belong in the relevant lesson. Keep complete applications in the separate projects repository; do not create project folders inside this notes repository.
+Each lesson is one numbered Markdown file under `chapters/`. Explanations, code examples, and small exercises belong in the relevant lesson. Each app has a numbered folder under `projects/` with its own source, screenshots, and beginner-friendly README.
 
 ## License
 
