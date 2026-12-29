@@ -85,7 +85,7 @@ npm run build
 
 ## Deployment
 
-Production site: [https://react-foundations-playground.vercel.app](https://react-foundations-playground.vercel.app)
+Production site: [https://01-react-foundations-playground.vercel.app](https://01-react-foundations-playground.vercel.app)
 
 The stable production domain is publicly reachable. Vercel Standard Protection keeps preview and unique deployment URLs protected.
 
