@@ -115,6 +115,18 @@ An interactive one-page storefront preview for learning JSX, function components
 
 The screenshot shows the app overview and its first React concept examples.
 
+### 02 - Northline Supply Interactive Catalog
+
+A multi-route catalog demo for browsing fictional outdoor gear. Visitors can search, filter, sort, inspect an item, and keep a temporary saved list. Its Project guide explains the workflows and the React ideas used to build them.
+
+- Project folder: [projects/02-interactive-catalog/](projects/02-interactive-catalog/)
+- Project README: [projects/02-interactive-catalog/README.md](projects/02-interactive-catalog/README.md)
+- Production URL: [https://02-interactive-catalog.vercel.app](https://02-interactive-catalog.vercel.app)
+
+![Northline Supply Interactive Catalog](projects/02-interactive-catalog/screenshot.png)
+
+The screenshot shows the catalog overview with its search, sorting, category filters, and product cards.
+
 ## Repository layout
 
 ```text

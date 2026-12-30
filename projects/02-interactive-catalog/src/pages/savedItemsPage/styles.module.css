@@ -1,0 +1,38 @@
+.intro {
+    padding: 1rem 0 0.25rem;
+}
+
+.intro h1 {
+    margin-bottom: 0.65rem;
+    font-size: clamp(2.5rem, 5vw, 3.8rem);
+}
+
+.intro > p:last-child {
+    max-width: 680px;
+    color: var(--color-muted);
+    font-size: 1.02rem;
+}
+
+.heading {
+    align-items: center;
+}
+
+.heading p {
+    margin-top: 0.35rem;
+    color: var(--color-muted);
+    font-size: 0.86rem;
+}
+
+.empty {
+    margin-top: 2.5rem;
+}
+
+.empty h2 {
+    margin-bottom: 0.55rem;
+    font-size: 1.65rem;
+}
+
+.empty > p:not(:first-of-type) {
+    margin-bottom: 1.2rem;
+    color: var(--color-muted);
+}

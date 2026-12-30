@@ -1,0 +1,159 @@
+.root {
+    padding-top: 2.3rem;
+}
+
+.breadcrumbs {
+    margin: 0 0 1.7rem;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+    color: #738075;
+    font-size: 0.84rem;
+}
+
+.breadcrumbs a {
+    color: var(--color-forest);
+    font-weight: 650;
+}
+
+.breadcrumbs a:hover {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+    align-items: start;
+    gap: clamp(2rem, 5vw, 5rem);
+}
+
+.copy {
+    padding-top: 0.7rem;
+}
+
+.meta {
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0.8rem;
+}
+
+.eyebrow {
+    margin: 0;
+}
+
+.copy h1 {
+    margin-bottom: 0.65rem;
+    font-size: clamp(2.45rem, 4.4vw, 3.7rem);
+}
+
+.lead {
+    margin-bottom: 1rem;
+    color: #526358;
+    font-size: 1.12rem;
+}
+
+.description {
+    color: var(--color-muted);
+    line-height: 1.75;
+}
+
+.priceRow {
+    margin: 1.6rem 0 1.15rem;
+    padding: 1.05rem 0;
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    border-top: 1px solid var(--color-line);
+    border-bottom: 1px solid var(--color-line);
+}
+
+.priceRow strong {
+    font-size: 1.7rem;
+    letter-spacing: -0.04em;
+}
+
+.priceRow span,
+.stateNote {
+    color: #79877b;
+    font-size: 0.8rem;
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.7rem;
+}
+
+.details {
+    margin-top: 2.1rem;
+}
+
+.details h2 {
+    margin-bottom: 0.8rem;
+    font-size: 1.15rem;
+}
+
+.details ul {
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 0.63rem;
+    list-style: none;
+}
+
+.details li {
+    display: flex;
+    align-items: center;
+    gap: 0.58rem;
+    color: #4e5f53;
+    font-size: 0.91rem;
+}
+
+.details li svg {
+    width: 1rem;
+    height: 1rem;
+    flex: 0 0 auto;
+    color: #6e8d5a;
+}
+
+.stateNote {
+    margin-top: 1.35rem;
+}
+
+@media (max-width: 900px) {
+    .layout {
+        gap: 2rem;
+    }
+}
+
+@media (max-width: 640px) {
+    .layout {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .copy {
+        padding-top: 0;
+    }
+
+    .meta {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    .copy h1 {
+        font-size: 2.6rem;
+    }
+
+    .actions {
+        align-items: stretch;
+        flex-direction: column;
+    }
+}

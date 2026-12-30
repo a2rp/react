@@ -1,0 +1,13 @@
+.root {
+    margin-top: 3rem;
+}
+
+.root h1 {
+    max-width: 700px;
+    margin: 0.4rem 0 0.8rem;
+    font-size: clamp(2.3rem, 5vw, 3.6rem);
+}
+
+.eyebrow {
+    margin-bottom: 0;
+}
