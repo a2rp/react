@@ -1,0 +1,36 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap");
+
+/* Page-level type, colors, and layout belong to this page module. */
+
+.appShell {
+    min-height: 100vh;
+    font-family: "DM Sans", sans-serif;
+    color: #1e312b;
+    background: #f4f5f1;
+    font-size: 16px;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-weight: 400;
+}
+
+.appShell :focus-visible {
+    outline: 3px solid #dc9d57;
+    outline-offset: 3px;
+}
+
+.appShell ::selection {
+    color: #fff;
+    background: #2b7059;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}

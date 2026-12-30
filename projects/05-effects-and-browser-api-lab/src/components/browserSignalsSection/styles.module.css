@@ -1,0 +1,123 @@
+/* signals component styles. */
+.goodState i {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #3d9a70;
+}
+.signalSection {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding-right: 34px;
+    padding-left: 34px;
+    scroll-margin-top: 92px;
+}
+.signalSection {
+    padding-top: 53px;
+    padding-bottom: 68px;
+    border-top: 1px solid #dce3dc;
+}
+.signalGrid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 13px;
+}
+.signalCard {
+    min-height: 180px;
+    padding: 19px;
+    border: 1px solid #dbe3db;
+    border-radius: 13px;
+    background: #fffefa;
+}
+.signalIcon {
+    display: grid;
+    width: 34px;
+    height: 34px;
+    place-items: center;
+    border-radius: 9px;
+    color: #36775e;
+    background: #e8f0e9;
+}
+.cardLabel {
+    margin: 18px 0 7px;
+    color: #7c8980;
+    font-size: 12px;
+}
+.signalCard > strong {
+    display: block;
+    overflow: hidden;
+    font-family: Manrope, sans-serif;
+    font-size: 20px;
+    letter-spacing: -0.04em;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.goodState,
+.badState,
+.cardFoot {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin-top: 10px;
+    color: #748279;
+    font-size: 11px;
+}
+.badState i {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #c76d5f;
+}
+.noticeValue {
+    font-size: 16px !important;
+}
+.switchRow {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin-top: 10px;
+    color: #647369;
+    font-size: 11px;
+}
+.switchRow input {
+    accent-color: #36775e;
+}
+.switchRow small {
+    margin-left: auto;
+    color: #97a198;
+    font-size: 10px;
+}
+
+@media (max-width: 900px) {
+    .signalSection {
+        padding-right: 23px;
+        padding-left: 23px;
+    }
+    .signalGrid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 650px) {
+    .signalSection {
+        padding-right: 18px;
+        padding-left: 18px;
+    }
+    .signalGrid {
+        gap: 9px;
+    }
+    .signalCard {
+        min-height: 163px;
+        padding: 14px;
+    }
+    .signalCard > strong {
+        font-size: 17px;
+    }
+    .switchRow {
+        flex-wrap: wrap;
+    }
+    .switchRow small {
+        width: 100%;
+        margin-left: 0;
+    }
+}

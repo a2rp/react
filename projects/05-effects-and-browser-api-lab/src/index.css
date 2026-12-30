@@ -1,0 +1,28 @@
+/* index.css contains only document-wide reset and root sizing rules. */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+    min-height: 100%;
+}
+
+body {
+    min-width: 320px;
+    margin: 0;
+}
+
+button,
+a,
+input {
+    color: inherit;
+    font: inherit;
+}
+
+a {
+    text-decoration: none;
+}

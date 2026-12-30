@@ -1,0 +1,9 @@
+{
+    "updatedAt": "2026-12-30T08:00:00Z",
+    "services": [
+        { "name": "Catalog API", "state": "Operational", "latency": "84 ms" },
+        { "name": "Search index", "state": "Operational", "latency": "126 ms" },
+        { "name": "Image delivery", "state": "Operational", "latency": "61 ms" }
+    ],
+    "note": "Sample same-origin data for effect and cleanup practice."
+}

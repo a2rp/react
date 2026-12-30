@@ -1,0 +1,254 @@
+/* request component styles. */
+.serviceDot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #3d9a70;
+}
+.requestSection {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding-right: 34px;
+    padding-left: 34px;
+    scroll-margin-top: 92px;
+}
+.requestIcon {
+    display: grid;
+    width: 34px;
+    height: 34px;
+    place-items: center;
+    border-radius: 9px;
+    color: #36775e;
+    background: #e8f0e9;
+}
+.requestSection {
+    padding-top: 56px;
+    padding-bottom: 70px;
+    border-top: 1px solid #dce3dc;
+}
+.requestPanel {
+    overflow: hidden;
+    border: 1px solid #d8e1d8;
+    border-radius: 15px;
+    background: #fffefa;
+}
+.requestIntro {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 22px 23px;
+}
+.requestIntro h3 {
+    margin: 0;
+    font-family: Manrope, sans-serif;
+    font-size: 17px;
+}
+.requestIntro p {
+    margin: 5px 0 0;
+    color: #748178;
+    font-size: 13px;
+}
+.requestControls {
+    display: flex;
+    gap: 8px;
+    margin-left: auto;
+}
+.primaryButton,
+.secondaryButton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    min-height: 39px;
+    padding: 0 13px;
+    border: 1px solid #d5dfd7;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 700;
+    transition:
+        background 0.18s ease,
+        transform 0.18s ease;
+}
+.primaryButton {
+    border-color: #286d52;
+    color: #fff;
+    background: #286d52;
+}
+.primaryButton:hover {
+    background: #1f5c44;
+    transform: translateY(-1px);
+}
+.secondaryButton {
+    color: #51645a;
+    background: #fff;
+}
+.secondaryButton:hover:not(:disabled) {
+    background: #f1f5f0;
+}
+.secondaryButton:disabled {
+    cursor: not-allowed;
+    opacity: 0.48;
+}
+.requestBody {
+    min-height: 110px;
+    padding: 0 23px 21px;
+}
+.loadingState,
+.emptyState {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 88px;
+    padding: 15px;
+    border-radius: 10px;
+    background: #f4f7f3;
+}
+.loadingState div,
+.emptyState div {
+    display: grid;
+    gap: 4px;
+}
+.loadingState strong,
+.emptyState strong {
+    font-size: 13px;
+}
+.loadingState small,
+.emptyState small {
+    color: #758279;
+    font-size: 12px;
+}
+.spinner {
+    width: 23px;
+    height: 23px;
+    border: 2px solid #cbd9cc;
+    border-top-color: #34765a;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+.cancelMark {
+    display: grid;
+    width: 25px;
+    height: 25px;
+    place-items: center;
+    border-radius: 50%;
+    color: #956644;
+    background: #f3e9db;
+}
+.errorState {
+    display: grid;
+    gap: 6px;
+    padding: 16px;
+    border-radius: 10px;
+    color: #8b4038;
+    background: #fbefed;
+    font-size: 13px;
+}
+.errorState span {
+    font-size: 12px;
+}
+.feedMeta {
+    display: flex;
+    justify-content: space-between;
+    padding: 13px 14px;
+    border-radius: 9px 9px 0 0;
+    color: #377456;
+    background: #edf5ed;
+}
+.feedMeta span {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 12px;
+    font-weight: 700;
+}
+.feedMeta small {
+    color: #718178;
+    font-size: 11px;
+}
+.serviceList {
+    border: 1px solid #e4e9e2;
+    border-top: 0;
+    border-radius: 0 0 9px 9px;
+}
+.serviceRow {
+    display: grid;
+    grid-template-columns: 10px 1fr 90px 110px;
+    align-items: center;
+    gap: 10px;
+    min-height: 42px;
+    padding: 0 14px;
+    border-top: 1px solid #edf0eb;
+    font-size: 12px;
+}
+.serviceRow:first-child {
+    border-top: 0;
+}
+.serviceRow > span:nth-child(3) {
+    color: #819087;
+    font-family: "DM Mono", monospace;
+    font-size: 11px;
+}
+.serviceRow b {
+    justify-self: end;
+    color: #347451;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+@media (max-width: 900px) {
+    .requestSection {
+        padding-right: 23px;
+        padding-left: 23px;
+    }
+}
+
+@media (max-width: 650px) {
+    .requestSection {
+        padding-right: 18px;
+        padding-left: 18px;
+    }
+    .requestIntro {
+        flex-wrap: wrap;
+        padding: 17px;
+    }
+    .requestIntro > div:nth-child(2) {
+        flex: 1;
+        min-width: 190px;
+    }
+    .requestIntro p {
+        line-height: 1.5;
+    }
+    .requestControls {
+        width: 100%;
+        margin-left: 0;
+    }
+    .requestControls button {
+        flex: 1;
+    }
+    .requestBody {
+        padding: 0 14px 14px;
+    }
+    .feedMeta {
+        align-items: start;
+        flex-direction: column;
+        gap: 6px;
+    }
+    .serviceRow {
+        grid-template-columns: 9px 1fr 60px;
+        gap: 7px;
+        padding: 0 9px;
+        font-size: 11px;
+    }
+    .serviceRow b {
+        grid-column: 2 / -1;
+        justify-self: start;
+        margin-top: -8px;
+        padding-bottom: 8px;
+    }
+}

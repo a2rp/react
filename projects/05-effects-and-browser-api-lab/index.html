@@ -1,0 +1,45 @@
+<!-- index.html provides the page metadata, shared favicon, React mount, and app entry. -->
+<!doctype html>
+<html lang="en">
+    <head>
+        <!-- Browser encoding and responsive viewport setup. -->
+        <meta charset="UTF-8" />
+        <!-- Use the shared favicon asset. -->
+        <link rel="icon" href="/favicon.ico" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="theme-color" content="#f4f5f1" />
+        <meta
+            name="description"
+            content="A hands-on React lab for timers, browser events, request cancellation, and effect cleanup."
+        />
+        <!-- Social previews use the shared preview image and the stable production URL. -->
+        <meta property="og:title" content="Effects & Browser API Lab" />
+        <meta
+            property="og:description"
+            content="Explore how React synchronizes with browser APIs and external systems."
+        />
+        <meta property="og:url" content="https://05-effects-and-browser-api-lab.vercel.app/" />
+        <meta
+            property="og:image"
+            content="https://05-effects-and-browser-api-lab.vercel.app/preview.png"
+        />
+        <meta property="og:type" content="website" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Effects & Browser API Lab" />
+        <meta
+            name="twitter:description"
+            content="Explore how React synchronizes with browser APIs and external systems."
+        />
+        <meta
+            name="twitter:image"
+            content="https://05-effects-and-browser-api-lab.vercel.app/preview.png"
+        />
+        <title>Effects & Browser API Lab</title>
+    </head>
+    <body>
+        <!-- React mounts the selected Home or NotFound page inside this element. -->
+        <div id="root"></div>
+        <!-- Start the React application from src/main.jsx. -->
+        <script type="module" src="/src/main.jsx"></script>
+    </body>
+</html>

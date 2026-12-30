@@ -151,6 +151,18 @@ A one-page project planning desk that keeps tasks, owners, and workspace prefere
 
 The screenshot shows the workspace summary, shared task board, and team workload.
 
+### 05 - Effects and Browser API Lab
+
+A one-page React workspace for learning when effects synchronize with timers, browser events, viewport changes, and requests. It includes a live clock, browser signal cards, a cancellable sample request, an in-app project guide, a mobile section menu, and a NotFound page for unknown paths.
+
+- Project folder: [projects/05-effects-and-browser-api-lab/](projects/05-effects-and-browser-api-lab/)
+- Project README: [projects/05-effects-and-browser-api-lab/README.md](projects/05-effects-and-browser-api-lab/README.md)
+- Production URL: [https://05-effects-and-browser-api-lab.vercel.app](https://05-effects-and-browser-api-lab.vercel.app)
+
+![Effects and Browser API Lab](projects/05-effects-and-browser-api-lab/screenshot.png)
+
+The screenshot shows Harborlight’s live monitor and browser signals at desktop size.
+
 ## Repository layout
 
 ```text
