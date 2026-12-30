@@ -1,0 +1,96 @@
+.widget {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto auto;
+    align-items: center;
+    gap: 0.8rem;
+    padding: 1rem;
+    border: 1px solid #dce6de;
+    border-radius: 0.85rem;
+    background: #fbfcfb;
+    outline: none;
+}
+
+.widget:focus-visible {
+    border-color: #288364;
+    box-shadow: 0 0 0 0.2rem rgb(40 131 100 / 15%);
+}
+
+.signal {
+    display: grid;
+    width: 2.5rem;
+    height: 2.5rem;
+    flex: 0 0 auto;
+    place-items: center;
+    border-radius: 0.75rem;
+    background: #f2f2e9;
+    color: #7c8567;
+    font-size: 1.2rem;
+}
+
+.signalActive {
+    background: #e2f4e8;
+    color: #238253;
+}
+
+.widgetCopy {
+    min-width: 0;
+}
+
+.widgetCopy strong,
+.widgetCopy small {
+    display: block;
+}
+
+.widgetCopy strong {
+    color: #345043;
+    font-size: 0.875rem;
+}
+
+.widgetCopy small {
+    margin-top: 0.25rem;
+    color: #7b8980;
+    font-size: 0.75rem;
+}
+
+.statePill {
+    padding: 0.35rem 0.55rem;
+    border: 1px solid #e3e6dc;
+    border-radius: 99px;
+    background: #f5f5ee;
+    color: #78806d;
+    font-size: 0.6875rem;
+    font-weight: 700;
+}
+
+.statePillActive {
+    border-color: #cce8d3;
+    background: #ecf7ee;
+    color: #2b7e50;
+}
+
+.widgetToggle {
+    min-height: 2.35rem;
+    padding: 0 0.7rem;
+    border: 0;
+    border-radius: 0.6rem;
+    background: #e8f1ea;
+    color: #28694d;
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.widgetToggle:hover,
+.widgetToggle:focus-visible {
+    background: #d9eade;
+}
+
+@media (max-width: 540px) {
+    .widget {
+        grid-template-columns: auto minmax(0, 1fr) auto;
+        gap: 0.65rem;
+    }
+
+    .statePill {
+        display: none;
+    }
+}

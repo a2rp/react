@@ -1,0 +1,48 @@
+<!--
+    File: index.html
+    Purpose: Provide the document metadata and mount points used by the React app.
+-->
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <!-- Keep the viewport aligned with the device width for responsive layouts. -->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta
+            name="description"
+            content="Explore practical React refs, DOM access, imperative handles, and portals in one interactive workbench."
+        />
+        <!-- Use the shared project favicon and social preview assets. -->
+        <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://06-refs-and-dom-workbench.vercel.app/" />
+        <meta property="og:title" content="Refs and DOM Workbench | React" />
+        <meta
+            property="og:description"
+            content="Explore practical React refs, DOM access, imperative handles, and portals in one interactive workbench."
+        />
+        <meta
+            property="og:image"
+            content="https://06-refs-and-dom-workbench.vercel.app/preview.png"
+        />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Refs and DOM Workbench | React" />
+        <meta
+            name="twitter:description"
+            content="Explore practical React refs, DOM access, imperative handles, and portals in one interactive workbench."
+        />
+        <meta
+            name="twitter:image"
+            content="https://06-refs-and-dom-workbench.vercel.app/preview.png"
+        />
+        <title>Refs and DOM Workbench | React</title>
+    </head>
+    <body>
+        <!-- React mounts the app here. -->
+        <div id="root"></div>
+        <!-- Portals render overlays here, outside the page layout tree. -->
+        <div id="portal-root"></div>
+        <!-- Load the React entry after the mount nodes exist. -->
+        <script type="module" src="/src/main.jsx"></script>
+    </body>
+</html>

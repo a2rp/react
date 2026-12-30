@@ -163,6 +163,18 @@ A one-page React workspace for learning when effects synchronize with timers, br
 
 The screenshot shows Harborlight’s live monitor and browser signals at desktop size.
 
+### 06 - Refs and DOM Workbench
+
+A one-page React workbench for learning when refs should reach a real DOM element. Focus an input, measure a panel, open a local file picker, call a narrow child-widget API, and render an accessible dialog with a portal. The in-app Project guide explains refs versus state, callback refs, `useImperativeHandle`, `createPortal`, and the source files behind each interaction.
+
+- Project folder: [projects/06-refs-and-dom-workbench/](projects/06-refs-and-dom-workbench/)
+- Project README: [projects/06-refs-and-dom-workbench/README.md](projects/06-refs-and-dom-workbench/README.md)
+- Production URL: [https://06-refs-and-dom-workbench.vercel.app](https://06-refs-and-dom-workbench.vercel.app)
+
+![Refs and DOM Workbench](projects/06-refs-and-dom-workbench/screenshot.png)
+
+The screenshot shows the React ref map and the first interactive focus example.
+
 ## Repository layout
 
 ```text

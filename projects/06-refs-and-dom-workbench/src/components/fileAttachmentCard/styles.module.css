@@ -1,0 +1,203 @@
+.card {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    padding: clamp(1.1rem, 3vw, 1.5rem);
+    border: 1px solid #dce6de;
+    border-radius: 1rem;
+    background: #fff;
+}
+
+.cardHeader {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1.2rem;
+}
+
+.cardIcon {
+    display: grid;
+    width: 2.5rem;
+    height: 2.5rem;
+    flex: 0 0 auto;
+    place-items: center;
+    border-radius: 0.7rem;
+    background: #fbf2e3;
+    color: #a46b21;
+    font-size: 1.1rem;
+}
+
+.cardTitleGroup strong,
+.cardTitleGroup small {
+    display: block;
+}
+
+.cardTitleGroup strong {
+    color: #294b3d;
+    font-size: 0.9rem;
+}
+
+.cardTitleGroup small {
+    margin-top: 0.2rem;
+    color: #7c8b82;
+    font-size: 0.75rem;
+}
+
+.hiddenInput {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+.emptyDropArea,
+.filePreview {
+    display: flex;
+    min-height: 8.5rem;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    border: 1px dashed #d9dfd7;
+    border-radius: 0.8rem;
+    background: #fafbf9;
+}
+
+.emptyDropArea {
+    flex-direction: column;
+    text-align: center;
+}
+
+.uploadIcon,
+.fileIcon {
+    display: grid;
+    width: 2.5rem;
+    height: 2.5rem;
+    place-items: center;
+    border-radius: 0.75rem;
+    background: #f4ecdc;
+    color: #986522;
+    font-size: 1.2rem;
+}
+
+.emptyDropArea strong {
+    margin-top: 0.15rem;
+    color: #486152;
+    font-size: 0.875rem;
+}
+
+.emptyDropArea > span:last-child {
+    color: #879188;
+    font-size: 0.75rem;
+}
+
+.filePreview {
+    justify-content: flex-start;
+    padding: 1rem;
+    border-style: solid;
+    border-color: #e2e8e1;
+    background: #f6f9f6;
+}
+
+.fileIcon {
+    flex: 0 0 auto;
+    background: #e8f1e9;
+    color: #347755;
+}
+
+.fileDetails {
+    min-width: 0;
+    flex: 1;
+}
+
+.fileDetails strong,
+.fileDetails span {
+    display: block;
+    overflow-wrap: anywhere;
+}
+
+.fileDetails strong {
+    color: #315341;
+    font-size: 0.8125rem;
+}
+
+.fileDetails span {
+    margin-top: 0.25rem;
+    color: #79877d;
+    font-size: 0.6875rem;
+    line-height: 1.45;
+}
+
+.removeButton {
+    display: grid;
+    width: 2.25rem;
+    height: 2.25rem;
+    flex: 0 0 auto;
+    place-items: center;
+    border: 1px solid #dce5dd;
+    border-radius: 0.6rem;
+    background: #fff;
+    color: #64766b;
+    font-size: 1rem;
+}
+
+.removeButton:hover,
+.removeButton:focus-visible {
+    border-color: #d8b5a6;
+    background: #fff8f5;
+    color: #9a4f3d;
+}
+
+.fileActions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem;
+    margin-top: 1rem;
+}
+
+.chooseButton {
+    display: inline-flex;
+    min-height: 2.55rem;
+    align-items: center;
+    justify-content: center;
+    gap: 0.45rem;
+    padding: 0 0.8rem;
+    border: 0;
+    border-radius: 0.65rem;
+    background: #176b54;
+    color: #fff;
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.chooseButton:hover,
+.chooseButton:focus-visible {
+    background: #105640;
+}
+
+.localNote {
+    color: #7e8d82;
+    font-size: 0.6875rem;
+}
+
+.cardNote {
+    margin: auto 0 0;
+    padding-top: 0.8rem;
+    border-top: 1px solid #edf1ed;
+    color: #7a8b80;
+    font-size: 0.75rem;
+    line-height: 1.5;
+}
+
+@media (max-width: 400px) {
+    .filePreview {
+        padding: 0.75rem;
+    }
+
+    .fileActions {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}

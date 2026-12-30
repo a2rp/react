@@ -1,0 +1,236 @@
+.section {
+    padding: 2rem 0 5.5rem;
+    scroll-margin-top: 6rem;
+}
+
+.labGrid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(17rem, 0.9fr);
+    gap: 1rem;
+}
+
+.editorCard,
+.explanationCard {
+    min-width: 0;
+    padding: clamp(1.15rem, 3vw, 1.65rem);
+    border: 1px solid #dce6de;
+    border-radius: 1rem;
+    background: #fff;
+}
+
+.cardTopline {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    color: #365348;
+    font-size: 0.875rem;
+    font-weight: 700;
+}
+
+.liveBadge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.35rem 0.55rem;
+    border-radius: 99px;
+    background: #ecf6ef;
+    color: #307654;
+    font-size: 0.6875rem;
+    font-weight: 700;
+}
+
+.inputLabel {
+    display: block;
+    margin-bottom: 0.45rem;
+    color: #51675c;
+    font-size: 0.8125rem;
+    font-weight: 700;
+}
+
+.titleInput {
+    width: 100%;
+    min-height: 3rem;
+    padding: 0.75rem 0.85rem;
+    border: 1px solid #cbd9cf;
+    border-radius: 0.65rem;
+    background: #fbfcfb;
+    color: #1f3d33;
+    outline: none;
+}
+
+.titleInput:focus {
+    border-color: #288364;
+    box-shadow: 0 0 0 0.2rem rgb(40 131 100 / 15%);
+}
+
+.editorActions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.7rem;
+    margin-top: 0.8rem;
+}
+
+.primaryButton,
+.textButton {
+    display: inline-flex;
+    min-height: 2.7rem;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0 0.85rem;
+    border: 0;
+    border-radius: 0.65rem;
+    font-size: 0.8125rem;
+    font-weight: 700;
+}
+
+.primaryButton {
+    background: #176b54;
+    color: #fff;
+}
+
+.primaryButton:hover,
+.primaryButton:focus-visible {
+    background: #105640;
+}
+
+.textButton {
+    background: transparent;
+    color: #557065;
+}
+
+.textButton:hover,
+.textButton:focus-visible {
+    background: #eef4ef;
+}
+
+.preview {
+    margin-top: 1.35rem;
+    padding: 1rem;
+    border: 1px solid #e2eae4;
+    border-radius: 0.75rem;
+    background: #f5f8f5;
+}
+
+.preview > span,
+.cardEyebrow {
+    color: #6c8879;
+    font-size: 0.625rem;
+    font-weight: 800;
+    letter-spacing: 0.11em;
+}
+
+.preview h3 {
+    margin: 0.4rem 0;
+    color: #244a3d;
+    font-size: 1.15rem;
+    letter-spacing: -0.025em;
+}
+
+.preview p {
+    margin: 0;
+    color: #74857b;
+    font-size: 0.75rem;
+    line-height: 1.5;
+}
+
+.explanationCard {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background:
+        radial-gradient(circle at 100% 0%, rgb(218 237 222 / 72%), transparent 36%),
+        #f0f6f1;
+}
+
+.cardEyebrow {
+    margin: 0 0 0.5rem;
+    text-transform: uppercase;
+}
+
+.explanationCard h3 {
+    margin: 0;
+    color: #204538;
+    font-size: 1.25rem;
+    letter-spacing: -0.035em;
+}
+
+.explanationCard > p:not(.cardEyebrow) {
+    margin: 0.7rem 0 1.2rem;
+    color: #63786c;
+    font-size: 0.875rem;
+    line-height: 1.65;
+}
+
+.explanationCard code {
+    margin: 0 0.15rem;
+    padding: 0.1rem 0.25rem;
+    border: 1px solid #d9e5dc;
+    border-radius: 0.3rem;
+    background: #f9fbf9;
+    color: #1b6b52;
+    font-size: 0.8em;
+}
+
+.conceptRows {
+    display: grid;
+    gap: 0.65rem;
+}
+
+.conceptRows > div {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    padding: 0.65rem;
+    border: 1px solid #dce8de;
+    border-radius: 0.65rem;
+    background: rgb(255 255 255 / 72%);
+}
+
+.conceptMark,
+.conceptMarkRef {
+    display: grid;
+    width: 1.9rem;
+    height: 1.9rem;
+    flex: 0 0 auto;
+    place-items: center;
+    border-radius: 0.55rem;
+    background: #d9efe0;
+    color: #237753;
+    font-size: 0.75rem;
+    font-weight: 800;
+}
+
+.conceptMarkRef {
+    background: #f8ead0;
+    color: #9b6922;
+}
+
+.conceptRows strong,
+.conceptRows small {
+    display: block;
+}
+
+.conceptRows strong {
+    color: #355447;
+    font-size: 0.8rem;
+}
+
+.conceptRows small {
+    margin-top: 0.15rem;
+    color: #788980;
+    font-size: 0.7rem;
+}
+
+@media (max-width: 700px) {
+    .section {
+        padding-bottom: 4rem;
+    }
+
+    .labGrid {
+        grid-template-columns: 1fr;
+    }
+}
