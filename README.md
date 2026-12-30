@@ -139,6 +139,18 @@ A multi-route volunteer intake and review workspace for a small community team. 
 
 The screenshot shows the volunteer intake form and its next-step guidance.
 
+### 04 - Northstar Project Planner
+
+A one-page project planning desk that keeps tasks, owners, and workspace preferences in shared state. The board supports creating and editing tasks, changing status, filtering work, and removing a task after confirmation. A reducer-backed Context keeps the overview, workload panel, header, and settings in sync. The Project guide explains the state shape, immutable updates, and derived values.
+
+- Project folder: [projects/04-state-management-planner/](projects/04-state-management-planner/)
+- Project README: [projects/04-state-management-planner/README.md](projects/04-state-management-planner/README.md)
+- Production URL: [https://04-state-management-planner.vercel.app](https://04-state-management-planner.vercel.app)
+
+![Northstar Project Planner](projects/04-state-management-planner/screenshot.png)
+
+The screenshot shows the workspace summary, shared task board, and team workload.
+
 ## Repository layout
 
 ```text

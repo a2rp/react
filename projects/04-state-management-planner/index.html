@@ -1,0 +1,28 @@
+<!-- index.html provides page metadata, shared preview assets, and the React mount. -->
+<!doctype html>
+<html lang="en">
+    <head>
+        <!-- Standard character and responsive viewport settings. -->
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <!-- Search and link-preview metadata describe the planner demo. -->
+        <meta name="description" content="Northstar is a simple project planning desk for shared tasks, owners, and team progress." />
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content="Northstar | Project planner" />
+        <meta property="og:description" content="A calm place to coordinate project priorities, owners, and progress." />
+        <meta property="og:image" content="/preview.png" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Northstar | Project planner" />
+        <meta name="twitter:description" content="A calm place to coordinate project priorities, owners, and progress." />
+        <meta name="twitter:image" content="/preview.png" />
+        <!-- Use the required shared project favicon. -->
+        <link rel="icon" href="/favicon.ico" />
+        <title>Northstar | Project planner</title>
+    </head>
+    <body>
+        <!-- React renders the application inside this mount element. -->
+        <div id="root"></div>
+        <!-- Vite loads the React entry module from src. -->
+        <script type="module" src="/src/main.jsx"></script>
+    </body>
+</html>

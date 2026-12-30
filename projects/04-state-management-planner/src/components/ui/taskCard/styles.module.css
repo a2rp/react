@@ -1,0 +1,217 @@
+.card {
+    display: grid;
+    align-content: start;
+    gap: 13px;
+    padding: 16px;
+    border: 1px solid var(--line);
+    border-radius: 13px;
+    background: white;
+    box-shadow: 0 4px 12px rgb(19 43 36 / 3%);
+}
+
+.cardTop,
+.cardDetails,
+.assignee,
+.dueDate {
+    display: flex;
+    align-items: center;
+}
+
+.cardTop,
+.cardDetails {
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.priority {
+    padding: 4px 9px;
+    border-radius: 99px;
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.high {
+    background: #fff0e8;
+    color: #a64d24;
+}
+
+.medium {
+    background: #fff5dc;
+    color: #805d0c;
+}
+
+.low {
+    background: #eaf2f0;
+    color: #28644d;
+}
+
+.editButton,
+.removeButton {
+    position: relative;
+    display: grid;
+    width: 34px;
+    height: 34px;
+    place-items: center;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    background: transparent;
+    color: var(--muted);
+    cursor: pointer;
+}
+
+.editButton:hover,
+.editButton:focus-visible,
+.removeButton:hover,
+.removeButton:focus-visible {
+    border-color: #f1d4ce;
+    background: #fff7f5;
+    color: #a73e2b;
+}
+
+.removeButton::after {
+    position: absolute;
+    z-index: 2;
+    right: 0;
+    bottom: calc(100% + 5px);
+    padding: 5px 8px;
+    border-radius: 5px;
+    background: var(--ink);
+    color: white;
+    content: attr(data-title);
+    font-size: 0.72rem;
+    opacity: 0;
+    pointer-events: none;
+    white-space: nowrap;
+}
+
+.editButton::after {
+    position: absolute;
+    z-index: 2;
+    right: 0;
+    bottom: calc(100% + 5px);
+    padding: 5px 8px;
+    border-radius: 5px;
+    background: var(--ink);
+    color: white;
+    content: attr(data-title);
+    font-size: 0.72rem;
+    opacity: 0;
+    pointer-events: none;
+    white-space: nowrap;
+}
+
+.editButton:hover::after,
+.editButton:focus-visible::after {
+    opacity: 1;
+}
+
+.removeButton:hover::after,
+.removeButton:focus-visible::after {
+    opacity: 1;
+}
+
+.card h3 {
+    margin: 0;
+    font-family: var(--display-font);
+    font-size: 1rem;
+    line-height: 1.35;
+}
+
+.projectName {
+    margin: -8px 0 0;
+    color: var(--muted);
+    font-size: 0.85rem;
+}
+
+.cardDetails {
+    min-height: 36px;
+    flex-wrap: wrap;
+    color: var(--muted-strong);
+    font-size: 0.8rem;
+}
+
+.assignee,
+.dueDate {
+    gap: 7px;
+}
+
+.avatar {
+    display: grid;
+    width: 28px;
+    height: 28px;
+    flex: 0 0 auto;
+    place-items: center;
+    border: 1px solid var(--line);
+    border-radius: 50%;
+    background: var(--surface-soft);
+    color: var(--green-strong);
+    font-size: 0.68rem;
+    font-weight: 700;
+}
+
+.statusField {
+    display: grid;
+    gap: 6px;
+    color: var(--muted);
+    font-size: 0.75rem;
+}
+
+.statusField select {
+    width: 100%;
+    min-height: 38px;
+    padding: 0 10px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: white;
+    color: var(--ink);
+    font: inherit;
+    font-size: 0.85rem;
+}
+
+.editForm,
+.editForm label {
+    display: grid;
+}
+
+.editForm {
+    gap: 9px;
+}
+
+.editForm label {
+    color: var(--muted);
+    gap: 4px;
+    font-size: 0.73rem;
+}
+
+.editForm input,
+.editForm select {
+    width: 100%;
+    min-height: 35px;
+    padding: 0 8px;
+    border: 1px solid var(--line);
+    border-radius: 7px;
+    background: white;
+    color: var(--ink);
+    font: inherit;
+    font-size: 0.78rem;
+}
+
+.editRow {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+}
+
+.saveButton {
+    display: inline-flex;
+    min-height: 35px;
+    align-items: center;
+    justify-content: center;
+    border: 0;
+    border-radius: 7px;
+    background: var(--green-strong);
+    color: white;
+    cursor: pointer;
+    gap: 7px;
+    font-size: 0.78rem;
+}
