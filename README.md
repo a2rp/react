@@ -127,6 +127,18 @@ A multi-route catalog demo for browsing fictional outdoor gear. Visitors can sea
 
 The screenshot shows the catalog overview with its search, sorting, category filters, and product cards.
 
+### 03 - Fieldnote Volunteer Desk
+
+A multi-route volunteer intake and review workspace for a small community team. Visitors can submit interest with event and shift choices, see field-level validation, and review or edit sample requests in a queue. The Project guide maps the form workflow to React 19 form actions, controlled and uncontrolled inputs, optimistic UI, and route handling.
+
+- Project folder: [projects/03-forms-and-validation-desk/](projects/03-forms-and-validation-desk/)
+- Project README: [projects/03-forms-and-validation-desk/README.md](projects/03-forms-and-validation-desk/README.md)
+- Production URL: [https://03-forms-and-validation-desk.vercel.app](https://03-forms-and-validation-desk.vercel.app)
+
+![Fieldnote Volunteer Desk](projects/03-forms-and-validation-desk/screenshot.png)
+
+The screenshot shows the volunteer intake form and its next-step guidance.
+
 ## Repository layout
 
 ```text

@@ -1,0 +1,384 @@
+.page {
+    width: 100%;
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.55fr) minmax(280px, 0.8fr);
+    align-items: start;
+    gap: 22px;
+}
+
+.formPanel,
+.sideCard,
+.privacyCard {
+    border: 1px solid var(--color-border);
+    border-radius: 13px;
+    background: #fff;
+}
+
+.formPanel {
+    padding: 27px 30px 24px;
+}
+
+.panelHeading {
+    display: flex;
+    align-items: center;
+    margin-bottom: 24px;
+    gap: 13px;
+}
+
+.stepNumber {
+    display: grid;
+    width: 42px;
+    height: 42px;
+    border-radius: 10px;
+    color: #286044;
+    background: #e8f1e9;
+    font-size: 0.77rem;
+    font-weight: 800;
+    place-items: center;
+}
+
+.panelHeading h2,
+.sideCard h2 {
+    margin: 0;
+    color: #25352d;
+    font-family: var(--font-display);
+    font-size: 1.17rem;
+    letter-spacing: -0.02em;
+}
+
+.panelHeading p {
+    margin: 2px 0 0;
+    color: var(--color-muted);
+    font-size: 0.82rem;
+}
+
+.successBanner {
+    display: flex;
+    align-items: flex-start;
+    margin: 0 0 19px;
+    padding: 12px 14px;
+    border: 1px solid #c6dfce;
+    border-radius: 8px;
+    color: #22543a;
+    background: #edf7ef;
+    font-size: 0.87rem;
+    gap: 9px;
+}
+
+.successBanner svg {
+    width: 18px;
+    height: 18px;
+    flex: 0 0 auto;
+}
+
+.fieldGrid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 19px 16px;
+}
+
+.field {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.field label,
+.fieldset legend {
+    color: #33443b;
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.field input,
+.field select,
+.field textarea {
+    width: 100%;
+    min-height: 45px;
+    padding: 10px 12px;
+    border: 1px solid #cfd9d1;
+    border-radius: 7px;
+    background: #fff;
+    font-size: 0.91rem;
+}
+
+.field textarea {
+    min-height: 94px;
+    resize: vertical;
+}
+
+.field input::placeholder,
+.field textarea::placeholder {
+    color: #8b9890;
+}
+
+.field input[aria-invalid="true"],
+.field select[aria-invalid="true"],
+.field textarea[aria-invalid="true"] {
+    border-color: #b7493f;
+    background: #fffafa;
+}
+
+.fullWidth {
+    grid-column: 1 / -1;
+}
+
+.fieldset {
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+.fieldset legend {
+    margin-bottom: 8px;
+    padding: 0;
+}
+
+.choiceRow {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.choice,
+.choiceSelected {
+    display: flex;
+    align-items: center;
+    min-height: 47px;
+    padding: 8px 11px;
+    border: 1px solid #d3ddd4;
+    border-radius: 7px;
+    color: #53655a;
+    background: white;
+    font-size: 0.84rem;
+    font-weight: 600;
+    gap: 9px;
+    cursor: pointer;
+}
+
+.choiceSelected {
+    border-color: #5d9872;
+    color: #245a3c;
+    background: #f0f7f1;
+}
+
+.choice input,
+.checkboxRow input {
+    width: 17px;
+    height: 17px;
+    margin: 0;
+    accent-color: #276044;
+    flex: 0 0 auto;
+}
+
+.fieldHint {
+    margin-top: -2px;
+    color: var(--color-muted);
+    font-size: 0.76rem;
+}
+
+.errorText {
+    color: var(--color-red);
+    font-size: 0.78rem;
+    font-weight: 600;
+}
+
+.checkboxRow {
+    display: flex;
+    align-items: flex-start;
+    padding: 12px 13px;
+    border: 1px solid #dce5dd;
+    border-radius: 8px;
+    color: #536359;
+    background: #f8faf8;
+    font-size: 0.83rem;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.checkboxRow input {
+    margin-top: 2px;
+}
+
+.formActions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 22px;
+    padding-top: 18px;
+    border-top: 1px solid #e7ece8;
+    gap: 16px;
+}
+
+.formActions p {
+    margin: 0;
+    color: var(--color-muted);
+    font-size: 0.77rem;
+}
+
+.sideColumn {
+    display: grid;
+    gap: 14px;
+}
+
+.sideCard {
+    padding: 23px;
+}
+
+.sideIcon {
+    display: grid;
+    width: 38px;
+    height: 38px;
+    margin-bottom: 14px;
+    border-radius: 9px;
+    color: #34704f;
+    background: #e9f2eb;
+    place-items: center;
+}
+
+.sideIcon svg {
+    width: 19px;
+    height: 19px;
+}
+
+.steps {
+    display: grid;
+    margin: 19px 0 20px;
+    padding: 0;
+    gap: 17px;
+    list-style: none;
+}
+
+.steps li {
+    display: grid;
+    grid-template-columns: 27px minmax(0, 1fr);
+    gap: 10px;
+}
+
+.steps li > span {
+    display: grid;
+    width: 25px;
+    height: 25px;
+    border: 1px solid #cbdccf;
+    border-radius: 50%;
+    color: #2e6848;
+    background: #f4f8f4;
+    font-size: 0.75rem;
+    font-weight: 700;
+    place-items: center;
+}
+
+.steps strong {
+    display: block;
+    color: #34483b;
+    font-size: 0.83rem;
+}
+
+.steps p {
+    margin: 3px 0 0;
+    color: var(--color-muted);
+    font-size: 0.78rem;
+    line-height: 1.45;
+}
+
+.textLink {
+    display: inline-flex;
+    align-items: center;
+    color: #286044;
+    font-size: 0.83rem;
+    font-weight: 700;
+    gap: 6px;
+}
+
+.textLink svg {
+    width: 17px;
+    height: 17px;
+}
+
+.privacyCard {
+    display: flex;
+    align-items: flex-start;
+    padding: 15px;
+    background: #eef4ef;
+    gap: 11px;
+}
+
+.privacyMark {
+    padding: 3px 5px;
+    border: 1px solid #bfd4c4;
+    border-radius: 4px;
+    color: #2f6747;
+    font-size: 0.61rem;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+}
+
+.privacyCard p {
+    margin: 0;
+    color: #526a59;
+    font-size: 0.78rem;
+    line-height: 1.5;
+}
+
+@media (max-width: 900px) {
+    .layout {
+        grid-template-columns: minmax(0, 1fr) 290px;
+        gap: 15px;
+    }
+
+    .formPanel {
+        padding: 23px 21px;
+    }
+
+    .sideCard {
+        padding: 19px;
+    }
+}
+
+@media (max-width: 720px) {
+    .layout {
+        grid-template-columns: 1fr;
+    }
+
+    .sideColumn {
+        grid-template-columns: 1fr 1fr;
+        align-items: start;
+    }
+}
+
+@media (max-width: 520px) {
+    .formPanel {
+        padding: 20px 16px;
+    }
+
+    .fieldGrid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .fullWidth {
+        grid-column: auto;
+    }
+
+    .choiceRow {
+        grid-template-columns: 1fr;
+    }
+
+    .sideColumn {
+        grid-template-columns: 1fr;
+    }
+
+    .formActions {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .formActions button {
+        width: 100%;
+    }
+}

@@ -1,0 +1,363 @@
+.page {
+    width: 100%;
+}
+
+.summaryGrid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin-bottom: 22px;
+    gap: 15px;
+}
+
+.summaryCard {
+    display: flex;
+    align-items: center;
+    min-height: 94px;
+    padding: 16px 18px;
+    border: 1px solid var(--color-border);
+    border-radius: 11px;
+    background: white;
+    gap: 13px;
+}
+
+.summaryIcon {
+    display: grid;
+    width: 41px;
+    height: 41px;
+    border-radius: 10px;
+    color: #32694b;
+    background: #eaf2eb;
+    flex: 0 0 auto;
+    place-items: center;
+}
+
+.summaryIcon svg {
+    width: 20px;
+    height: 20px;
+}
+
+.reviewIcon {
+    color: #956225;
+    background: #fbf1e5;
+}
+
+.doneIcon {
+    color: #356c70;
+    background: #eaf4f2;
+}
+
+.summaryCard div {
+    display: grid;
+    gap: 1px;
+}
+
+.summaryCard small {
+    color: var(--color-muted);
+    font-size: 0.79rem;
+}
+
+.summaryCard strong {
+    color: #23342b;
+    font-family: var(--font-display);
+    font-size: 1.48rem;
+    line-height: 1.1;
+}
+
+.listPanel {
+    overflow: hidden;
+    border: 1px solid var(--color-border);
+    border-radius: 12px;
+    background: white;
+}
+
+.listHeading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 21px 22px 17px;
+    gap: 20px;
+}
+
+.listHeading h2 {
+    margin: 0;
+    color: #26372e;
+    font-family: var(--font-display);
+    font-size: 1.12rem;
+}
+
+.listHeading p {
+    margin: 3px 0 0;
+    color: var(--color-muted);
+    font-size: 0.82rem;
+}
+
+.queueCount {
+    padding: 6px 10px;
+    border: 1px solid #ead8b9;
+    border-radius: 99px;
+    color: #88591f;
+    background: #fff8ec;
+    font-size: 0.75rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.tableWrap {
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+.tableWrap table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.tableWrap th {
+    padding: 11px 13px;
+    border-top: 1px solid #e6ece7;
+    border-bottom: 1px solid #e6ece7;
+    color: #68776e;
+    background: #f8faf8;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.035em;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.tableWrap th:first-child,
+.tableWrap td:first-child {
+    padding-left: 22px;
+}
+
+.tableWrap td {
+    padding: 14px 13px;
+    border-bottom: 1px solid #edf0ed;
+    color: #5e6c63;
+    font-size: 0.8rem;
+    vertical-align: middle;
+}
+
+.tableWrap tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+.tableWrap td > strong,
+.tableWrap td > small {
+    display: block;
+}
+
+.tableWrap td > strong {
+    color: #34463a;
+    font-size: 0.81rem;
+}
+
+.tableWrap td > small {
+    margin-top: 3px;
+    color: var(--color-muted);
+    font-size: 0.75rem;
+    white-space: nowrap;
+}
+
+.personCell {
+    display: flex;
+    align-items: center;
+    min-width: 184px;
+    gap: 9px;
+}
+
+.avatar {
+    display: grid;
+    width: 33px;
+    height: 33px;
+    border: 1px solid #d4e0d6;
+    border-radius: 50%;
+    color: #37684b;
+    background: #edf4ee;
+    font-size: 0.65rem;
+    font-weight: 700;
+    flex: 0 0 auto;
+    place-items: center;
+}
+
+.personCell > span:last-child {
+    display: grid;
+    gap: 2px;
+}
+
+.personCell strong {
+    color: #324439;
+    font-size: 0.82rem;
+    white-space: nowrap;
+}
+
+.personCell a {
+    display: inline-flex;
+    align-items: center;
+    color: #748178;
+    font-size: 0.71rem;
+    gap: 4px;
+    white-space: nowrap;
+}
+
+.personCell a svg {
+    width: 13px;
+    height: 13px;
+}
+
+.accessNote {
+    color: #976626 !important;
+}
+
+.status {
+    display: inline-flex;
+    align-items: center;
+    padding: 5px 8px;
+    border-radius: 99px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    gap: 5px;
+    white-space: nowrap;
+}
+
+.status span {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: currentColor;
+}
+
+.waiting {
+    color: #956021;
+    background: #fff4df;
+}
+
+.reviewed {
+    color: #316847;
+    background: #eaf4ec;
+}
+
+.reviewButton {
+    position: relative;
+    display: grid;
+    width: 34px;
+    min-height: 34px;
+    padding: 0;
+    border: 1px solid #c8d9cc;
+    border-radius: 7px;
+    color: #286044;
+    background: white;
+    place-items: center;
+}
+
+.actionGroup {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.reviewButton:hover:not(:disabled) {
+    border-color: #55916d;
+    background: #f0f7f1;
+}
+
+.reviewButton:disabled {
+    opacity: 0.55;
+    cursor: wait;
+}
+
+.reviewButton svg {
+    width: 17px;
+    height: 17px;
+}
+
+.reviewButton::after {
+    position: absolute;
+    z-index: 10;
+    right: calc(100% + 7px);
+    padding: 5px 8px;
+    border-radius: 5px;
+    color: white;
+    background: #1d2b26;
+    content: attr(data-title);
+    font-size: 0.68rem;
+    opacity: 0;
+    pointer-events: none;
+    white-space: nowrap;
+}
+
+.reviewButton:hover::after,
+.reviewButton:focus-visible::after {
+    opacity: 1;
+}
+
+.completeText {
+    color: #7a877e;
+    font-size: 0.75rem;
+    white-space: nowrap;
+}
+
+.demoNote {
+    margin: 0;
+    padding: 13px 22px;
+    border-top: 1px solid #edf0ed;
+    color: #718076;
+    background: #fbfcfb;
+    font-size: 0.76rem;
+}
+
+@media (max-width: 740px) {
+    .summaryGrid {
+        gap: 9px;
+    }
+
+    .summaryCard {
+        min-height: 85px;
+        padding: 13px;
+        gap: 9px;
+    }
+
+    .summaryIcon {
+        width: 35px;
+        height: 35px;
+    }
+
+    .summaryCard small {
+        font-size: 0.7rem;
+    }
+
+    .summaryCard strong {
+        font-size: 1.3rem;
+    }
+}
+
+@media (max-width: 540px) {
+    .summaryGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .summaryCard {
+        min-height: 72px;
+    }
+
+    .listHeading {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 17px;
+        gap: 10px;
+    }
+
+    .tableWrap table {
+        min-width: 760px;
+    }
+
+    .tableWrap th:first-child,
+    .tableWrap td:first-child {
+        padding-left: 15px;
+    }
+
+    .demoNote {
+        padding-inline: 15px;
+    }
+}
