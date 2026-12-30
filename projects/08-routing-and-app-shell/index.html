@@ -1,0 +1,46 @@
+<!-- index.html — supplies the document metadata and React mount point for Waypoint. -->
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <!-- Page metadata describes the project without relying on JavaScript. -->
+        <title>Waypoint | Community workspace</title>
+        <meta
+            name="description"
+            content="A small community operations workspace for coordinating local groups and shared spaces."
+        />
+        <meta name="author" content="Ashish Ranjan" />
+        <meta name="theme-color" content="#f5f7f3" />
+
+        <!-- The shared favicon is copied unchanged from the React starter assets. -->
+        <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+
+        <!-- Social preview metadata uses the shared project preview image. -->
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content="Waypoint" />
+        <meta property="og:title" content="Waypoint | Community workspace" />
+        <meta
+            property="og:description"
+            content="A small community operations workspace for coordinating local groups and shared spaces."
+        />
+        <meta property="og:image" content="/preview.png" />
+
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Waypoint | Community workspace" />
+        <meta
+            name="twitter:description"
+            content="A small community operations workspace for coordinating local groups and shared spaces."
+        />
+        <meta name="twitter:image" content="/preview.png" />
+    </head>
+
+    <body>
+        <!-- React mounts the shared routed app shell into this element. -->
+        <div id="root"></div>
+
+        <!-- The entry script creates the router and renders the app. -->
+        <script type="module" src="/src/main.jsx"></script>
+    </body>
+</html>

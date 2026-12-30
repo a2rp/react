@@ -187,6 +187,18 @@ A multi-route reference app for developers and learners who want reusable React 
 
 The screenshot shows Openform's overview, pattern groups, and project guide entry point.
 
+### 08 - Waypoint Routing and App Shell
+
+A multi-route community operations workspace for small teams. Open community spaces, review nested workspace overviews, and filter activity with URL search parameters. Its shared shell stays in place across lazy-loaded routes and includes mobile navigation, route recovery, and a project guide.
+
+- Project folder: [projects/08-routing-and-app-shell/](projects/08-routing-and-app-shell/)
+- Project README: [projects/08-routing-and-app-shell/README.md](projects/08-routing-and-app-shell/README.md)
+- Production URL: [https://08-routing-and-app-shell.vercel.app](https://08-routing-and-app-shell.vercel.app)
+
+![Waypoint Routing and App Shell](projects/08-routing-and-app-shell/screenshot.png)
+
+The screenshot shows Waypoint's community overview and workspace cards.
+
 ## Repository layout
 
 ```text
