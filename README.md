@@ -175,6 +175,18 @@ A one-page React workbench for learning when refs should reach a real DOM elemen
 
 The screenshot shows the React ref map and the first interactive focus example.
 
+### 07 - Openform Accessible Component Library
+
+A multi-route reference app for developers and learners who want reusable React patterns with accessible names, clear focus, and keyboard behavior. It includes working examples for disclosure menus, keyboard tabs, controlled and uncontrolled forms, status messages, confirmation dialogs, and sortable tables. The Project guide maps each workflow to its React components, hooks, Context, portals, and route setup.
+
+- Project folder: [projects/07-accessible-component-library/](projects/07-accessible-component-library/)
+- Project README: [projects/07-accessible-component-library/README.md](projects/07-accessible-component-library/README.md)
+- Production URL: [https://07-accessible-component-library.vercel.app](https://07-accessible-component-library.vercel.app)
+
+![Openform Accessible Component Library](projects/07-accessible-component-library/screenshot.png)
+
+The screenshot shows Openform's overview, pattern groups, and project guide entry point.
+
 ## Repository layout
 
 ```text

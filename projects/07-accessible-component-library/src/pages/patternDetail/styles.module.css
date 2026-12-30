@@ -1,0 +1,134 @@
+.page {
+    width: min(100%, 75rem);
+    min-height: 64vh;
+    margin-inline: auto;
+    padding: 2rem 1.5rem 4rem;
+}
+
+.backLink {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    margin-bottom: 1.5rem;
+    color: var(--color-green-dark);
+    font-size: 0.85rem;
+    text-decoration: none;
+}
+
+.backLink:hover {
+    text-decoration: underline;
+    text-underline-offset: 0.2rem;
+}
+
+.contentGrid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.65fr) minmax(14rem, 0.7fr);
+    align-items: start;
+    gap: 1rem;
+    margin-top: 1.8rem;
+}
+
+.mainColumn,
+.sideColumn {
+    display: grid;
+    gap: 1rem;
+}
+
+.conceptSection,
+.noteCard {
+    padding: 1.2rem;
+    border: 1px solid var(--color-line);
+    border-radius: 0.9rem;
+    background: var(--color-paper);
+}
+
+.conceptSection h2,
+.noteCard h2 {
+    font-size: 1.12rem;
+}
+
+.conceptSection > p,
+.noteCard > p:not(.noteEyebrow) {
+    margin-top: 0.55rem;
+    color: var(--color-muted);
+    font-size: 0.89rem;
+}
+
+.conceptSection ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin: 0.9rem 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.conceptSection li,
+.tagList li {
+    padding: 0.3rem 0.55rem;
+    border: 1px solid var(--color-line);
+    border-radius: 999px;
+    color: var(--color-green-dark);
+    background: var(--color-canvas);
+    font-size: 0.76rem;
+}
+
+.noteEyebrow {
+    margin-bottom: 0.55rem;
+    color: var(--color-green);
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+}
+
+.tagList {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin: 0.8rem 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.nextLink {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding: 0.9rem 1rem;
+    border: 1px solid var(--color-line);
+    border-radius: 0.8rem;
+    color: var(--color-green-dark);
+    background: var(--color-soft-green);
+    text-decoration: none;
+}
+
+.nextLink span {
+    display: grid;
+    gap: 0.15rem;
+}
+
+.nextLink small {
+    color: var(--color-muted);
+    font-size: 0.74rem;
+}
+
+.nextLink strong {
+    font-size: 0.9rem;
+}
+
+.nextLink svg {
+    flex: 0 0 auto;
+}
+
+@media (max-width: 760px) {
+    .contentGrid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 620px) {
+    .page {
+        padding: 1rem 1rem 3rem;
+    }
+}

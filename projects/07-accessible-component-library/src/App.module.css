@@ -1,0 +1,46 @@
+/* File: App.module.css - Shared app layout and document theme. */
+:global(:root) {
+    --color-ink: #183c34;
+    --color-muted: #65776e;
+    --color-line: #dce7df;
+    --color-paper: #fffefa;
+    --color-canvas: #f5f7f2;
+    --color-green: #286c58;
+    --color-green-dark: #184d3e;
+    --color-soft-green: #e9f2ec;
+    --color-gold: #d79b50;
+}
+
+:global(body) {
+    color: var(--color-ink);
+    background: var(--color-canvas);
+    font-family: Inter, "Segoe UI", sans-serif;
+    font-size: 1rem;
+    line-height: 1.55;
+}
+
+:global(h1),
+:global(h2),
+:global(h3),
+:global(p) {
+    margin: 0;
+}
+
+:global(h1),
+:global(h2),
+:global(h3) {
+    line-height: 1.2;
+    letter-spacing: -0.025em;
+}
+
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-height: 100vh;
+}
+
+.main {
+    flex: 1 0 auto;
+    width: 100%;
+}

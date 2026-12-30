@@ -1,0 +1,34 @@
+.panel {
+    overflow: hidden;
+    border: 1px solid var(--color-line);
+    border-radius: 1rem;
+    background: var(--color-paper);
+}
+
+.heading {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    padding: 1rem 1.2rem;
+    border-bottom: 1px solid var(--color-line);
+}
+
+.heading h2 {
+    font-size: 1rem;
+    letter-spacing: 0;
+}
+
+.icon {
+    display: grid;
+    width: 2rem;
+    height: 2rem;
+    place-items: center;
+    border-radius: 0.55rem;
+    color: var(--color-green);
+    background: var(--color-soft-green);
+}
+
+.content {
+    min-height: 12rem;
+    padding: 1.4rem;
+}

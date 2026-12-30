@@ -1,0 +1,93 @@
+.example {
+    display: grid;
+    justify-items: start;
+    gap: 0.8rem;
+}
+
+.openButton,
+.confirmButton {
+    min-height: 2.75rem;
+    padding: 0.6rem 0.9rem;
+    border: 0;
+    border-radius: 0.55rem;
+    color: #fff;
+    background: var(--color-green);
+    font-weight: 700;
+}
+
+.openButton:hover,
+.confirmButton:hover {
+    background: var(--color-green-dark);
+}
+
+.result {
+    color: var(--color-green-dark);
+}
+
+.hint {
+    color: var(--color-muted);
+    font-size: 0.83rem;
+}
+
+.backdrop {
+    position: fixed;
+    z-index: 40;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    padding: 1rem;
+    background: rgb(20 35 30 / 48%);
+}
+
+.dialog {
+    width: min(100%, 29rem);
+    padding: 1.25rem;
+    border: 1px solid var(--color-line);
+    border-radius: 0.9rem;
+    background: var(--color-paper);
+    box-shadow: 0 1rem 2rem rgb(18 45 36 / 22%);
+}
+
+.dialogHeading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.8rem;
+}
+
+.dialogHeading h3 {
+    font-size: 1.25rem;
+}
+
+.closeButton {
+    display: grid;
+    width: 2.3rem;
+    height: 2.3rem;
+    flex: 0 0 auto;
+    place-items: center;
+    padding: 0;
+    border: 1px solid var(--color-line);
+    border-radius: 50%;
+    background: transparent;
+}
+
+.dialog > p {
+    margin-top: 0.7rem;
+    color: var(--color-muted);
+}
+
+.dialogActions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 0.55rem;
+    margin-top: 1.2rem;
+}
+
+.cancelButton {
+    min-height: 2.65rem;
+    padding: 0.55rem 0.8rem;
+    border: 1px solid var(--color-line);
+    border-radius: 0.55rem;
+    background: var(--color-paper);
+}

@@ -1,0 +1,188 @@
+.page {
+    width: min(100%, 75rem);
+    margin-inline: auto;
+    padding: 2.25rem 1.5rem 4rem;
+}
+
+.eyebrow {
+    margin-bottom: 0.45rem;
+    color: var(--color-green);
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 0.11em;
+}
+
+.summary,
+.workflow,
+.technology,
+.routes {
+    margin-top: 1.6rem;
+    padding: 1.25rem;
+    border: 1px solid var(--color-line);
+    border-radius: 0.9rem;
+    background: var(--color-paper);
+}
+
+.summary h2,
+.workflow h2,
+.technology h2,
+.routes h2 {
+    font-family: Georgia, serif;
+    font-size: 1.55rem;
+    font-weight: 500;
+}
+
+.summary p {
+    max-width: 65rem;
+    margin-top: 0.65rem;
+    color: var(--color-muted);
+}
+
+.workflow {
+    display: grid;
+    grid-template-columns: minmax(12rem, 0.75fr) minmax(0, 1.6fr);
+    gap: 1.5rem;
+    background: var(--color-soft-green);
+}
+
+.workflow ol {
+    display: grid;
+    gap: 0.7rem;
+    margin: 0;
+    padding-left: 1.25rem;
+}
+
+.workflow li {
+    padding-left: 0.3rem;
+}
+
+.workflow li::marker {
+    color: var(--color-green);
+    font-weight: 800;
+}
+
+.workflow li span {
+    display: block;
+    color: var(--color-muted);
+    font-size: 0.88rem;
+}
+
+.technology,
+.routes {
+    margin-top: 2rem;
+}
+
+.guideList {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.8rem;
+    margin-top: 1.1rem;
+}
+
+.guideItem {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-content: start;
+    gap: 0.75rem;
+    padding: 1rem;
+    border: 1px solid var(--color-line);
+    border-radius: 0.75rem;
+    background: #fff;
+}
+
+.guideIcon {
+    display: grid;
+    width: 2.25rem;
+    height: 2.25rem;
+    place-items: center;
+    border-radius: 0.6rem;
+    color: var(--color-green);
+    background: var(--color-soft-green);
+}
+
+.guideItem h3 {
+    font-size: 1rem;
+    letter-spacing: 0;
+}
+
+.guideItem p {
+    margin-top: 0.35rem;
+    color: var(--color-muted);
+    font-size: 0.86rem;
+}
+
+.fileList {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+    margin-top: 0.7rem;
+}
+
+.fileList code,
+.routeCard code {
+    overflow-wrap: anywhere;
+    padding: 0.2rem 0.35rem;
+    border-radius: 0.3rem;
+    color: var(--color-green-dark);
+    background: #f0f4ef;
+    font-size: 0.7rem;
+}
+
+.routeGrid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.65rem;
+    margin-top: 1rem;
+}
+
+.routeCard {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.75rem;
+    border: 1px solid var(--color-line);
+    border-radius: 0.65rem;
+    text-decoration: none;
+}
+
+.routeCard:hover {
+    border-color: #9cbbaa;
+    background: var(--color-soft-green);
+}
+
+.routeCard strong {
+    font-size: 0.85rem;
+}
+
+.routeCard code {
+    grid-column: 1;
+    justify-self: start;
+}
+
+.routeCard svg {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    color: var(--color-green);
+}
+
+@media (max-width: 800px) {
+    .workflow {
+        grid-template-columns: 1fr;
+    }
+
+    .routeGrid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 620px) {
+    .page {
+        padding: 1rem 1rem 3rem;
+    }
+
+    .guideList,
+    .routeGrid {
+        grid-template-columns: 1fr;
+    }
+}
