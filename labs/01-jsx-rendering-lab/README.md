@@ -6,6 +6,8 @@ JSX Rendering Lab is a small, single-page React practice demo for learners who w
 
 Change the member name, switch the availability state, or hide the next shift. The preview updates from the same React state, and the source panel shows the values used by the JSX example. Clear the name field to see the fallback expression in the preview.
 
+Production demo: [JSX Rendering Lab](https://01-jsx-rendering-lab.vercel.app)
+
 ## React concepts demonstrated
 
 - Components return a readable tree of nested JSX elements.

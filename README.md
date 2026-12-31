@@ -209,6 +209,7 @@ An interactive single-page demo that shows JSX structure, expressions, attribute
 
 - Lab folder: [labs/01-jsx-rendering-lab/](labs/01-jsx-rendering-lab/)
 - Lab README: [labs/01-jsx-rendering-lab/README.md](labs/01-jsx-rendering-lab/README.md)
+- Production URL: [https://01-jsx-rendering-lab.vercel.app](https://01-jsx-rendering-lab.vercel.app)
 
 ![JSX Rendering Lab](labs/01-jsx-rendering-lab/screenshot.png)
 
