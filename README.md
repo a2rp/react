@@ -1,8 +1,8 @@
-﻿# React Notes, Projects, and Labs
+﻿# React Learning Notes
 
-A beginner-friendly guide to learning React through clear explanations, original examples, and short practice tasks. The 57 lessons move from the first React render to forms, hooks, data loading, testing, accessibility, and production concepts. Focused concept labs let you isolate and try one React idea at a time.
+A beginner-friendly guide to learning React through clear explanations, original examples, and short practice tasks. The 57 lessons move from the first React render to forms, hooks, data loading, testing, accessibility, and production concepts.
 
-This repository keeps learning notes, complete practice apps, and focused concept demos together. The numbered lessons live in `notes/`, realistic React applications live in `projects/`, and short interactive demonstrations live in `labs/`.
+This repository contains the numbered React learning lessons in `notes/`. A single multi-page React Lab with interactive examples, practice questions, and solutions is planned as a companion to these notes.
 
 ## Start here
 
@@ -99,144 +99,18 @@ You do not need previous React experience. Basic JavaScript, HTML, and CSS will 
 
 Follow the chapters in order on your first pass. Later, use the course contents above to return to a particular topic. Focus on understanding how data changes and how that change updates the screen instead of memorizing every API.
 
-When you are ready to connect those ideas to an app, explore the projects below. Each app has its own README with the workflow, source map, local run commands, and screenshots.
-
-## Projects
-
-### 01 - React Foundations Playground
-
-An interactive one-page storefront preview for learning JSX, function components, props, children, composition, conditional rendering, events, and state. Save sample products, open their details, and use the in-app Project guide to find the source code behind each behavior.
-
-- Project folder: [projects/01-react-foundations-playground/](projects/01-react-foundations-playground/)
-- Project README: [projects/01-react-foundations-playground/README.md](projects/01-react-foundations-playground/README.md)
-- Production URL: [https://01-react-foundations-playground.vercel.app](https://01-react-foundations-playground.vercel.app)
-
-![React Foundations Playground](projects/01-react-foundations-playground/screenshot.png)
-
-The screenshot shows the app overview and its first React concept examples.
-
-### 02 - Northline Supply Interactive Catalog
-
-A multi-route catalog demo for browsing fictional outdoor gear. Visitors can search, filter, sort, inspect an item, and keep a temporary saved list. Its Project guide explains the workflows and the React ideas used to build them.
-
-- Project folder: [projects/02-interactive-catalog/](projects/02-interactive-catalog/)
-- Project README: [projects/02-interactive-catalog/README.md](projects/02-interactive-catalog/README.md)
-- Production URL: [https://02-interactive-catalog.vercel.app](https://02-interactive-catalog.vercel.app)
-
-![Northline Supply Interactive Catalog](projects/02-interactive-catalog/screenshot.png)
-
-The screenshot shows the catalog overview with its search, sorting, category filters, and product cards.
-
-### 03 - Fieldnote Volunteer Desk
-
-A multi-route volunteer intake and review workspace for a small community team. Visitors can submit interest with event and shift choices, see field-level validation, and review or edit sample requests in a queue. The Project guide maps the form workflow to React 19 form actions, controlled and uncontrolled inputs, optimistic UI, and route handling.
-
-- Project folder: [projects/03-forms-and-validation-desk/](projects/03-forms-and-validation-desk/)
-- Project README: [projects/03-forms-and-validation-desk/README.md](projects/03-forms-and-validation-desk/README.md)
-- Production URL: [https://03-forms-and-validation-desk.vercel.app](https://03-forms-and-validation-desk.vercel.app)
-
-![Fieldnote Volunteer Desk](projects/03-forms-and-validation-desk/screenshot.png)
-
-The screenshot shows the volunteer intake form and its next-step guidance.
-
-### 04 - Northstar Project Planner
-
-A one-page project planning desk that keeps tasks, owners, and workspace preferences in shared state. The board supports creating and editing tasks, changing status, filtering work, and removing a task after confirmation. A reducer-backed Context keeps the overview, workload panel, header, and settings in sync. The Project guide explains the state shape, immutable updates, and derived values.
-
-- Project folder: [projects/04-state-management-planner/](projects/04-state-management-planner/)
-- Project README: [projects/04-state-management-planner/README.md](projects/04-state-management-planner/README.md)
-- Production URL: [https://04-state-management-planner.vercel.app](https://04-state-management-planner.vercel.app)
-
-![Northstar Project Planner](projects/04-state-management-planner/screenshot.png)
-
-The screenshot shows the workspace summary, shared task board, and team workload.
-
-### 05 - Effects and Browser API Lab
-
-A one-page React workspace for learning when effects synchronize with timers, browser events, viewport changes, and requests. It includes a live clock, browser signal cards, a cancellable sample request, an in-app project guide, a mobile section menu, and a NotFound page for unknown paths.
-
-- Project folder: [projects/05-effects-and-browser-api-lab/](projects/05-effects-and-browser-api-lab/)
-- Project README: [projects/05-effects-and-browser-api-lab/README.md](projects/05-effects-and-browser-api-lab/README.md)
-- Production URL: [https://05-effects-and-browser-api-lab.vercel.app](https://05-effects-and-browser-api-lab.vercel.app)
-
-![Effects and Browser API Lab](projects/05-effects-and-browser-api-lab/screenshot.png)
-
-The screenshot shows Harborlight’s live monitor and browser signals at desktop size.
-
-### 06 - Refs and DOM Workbench
-
-A one-page React workbench for learning when refs should reach a real DOM element. Focus an input, measure a panel, open a local file picker, call a narrow child-widget API, and render an accessible dialog with a portal. The in-app Project guide explains refs versus state, callback refs, `useImperativeHandle`, `createPortal`, and the source files behind each interaction.
-
-- Project folder: [projects/06-refs-and-dom-workbench/](projects/06-refs-and-dom-workbench/)
-- Project README: [projects/06-refs-and-dom-workbench/README.md](projects/06-refs-and-dom-workbench/README.md)
-- Production URL: [https://06-refs-and-dom-workbench.vercel.app](https://06-refs-and-dom-workbench.vercel.app)
-
-![Refs and DOM Workbench](projects/06-refs-and-dom-workbench/screenshot.png)
-
-The screenshot shows the React ref map and the first interactive focus example.
-
-### 07 - Openform Accessible Component Library
-
-A multi-route reference app for developers and learners who want reusable React patterns with accessible names, clear focus, and keyboard behavior. It includes working examples for disclosure menus, keyboard tabs, controlled and uncontrolled forms, status messages, confirmation dialogs, and sortable tables. The Project guide maps each workflow to its React components, hooks, Context, portals, and route setup.
-
-- Project folder: [projects/07-accessible-component-library/](projects/07-accessible-component-library/)
-- Project README: [projects/07-accessible-component-library/README.md](projects/07-accessible-component-library/README.md)
-- Production URL: [https://07-accessible-component-library.vercel.app](https://07-accessible-component-library.vercel.app)
-
-![Openform Accessible Component Library](projects/07-accessible-component-library/screenshot.png)
-
-The screenshot shows Openform's overview, pattern groups, and project guide entry point.
-
-### 08 - Waypoint Routing and App Shell
-
-A multi-route community operations workspace for small teams. Open community spaces, review nested workspace overviews, and filter activity with URL search parameters. Its shared shell stays in place across lazy-loaded routes and includes mobile navigation, route recovery, and a project guide.
-
-- Project folder: [projects/08-routing-and-app-shell/](projects/08-routing-and-app-shell/)
-- Project README: [projects/08-routing-and-app-shell/README.md](projects/08-routing-and-app-shell/README.md)
-- Production URL: [https://08-routing-and-app-shell.vercel.app](https://08-routing-and-app-shell.vercel.app)
-
-![Waypoint Routing and App Shell](projects/08-routing-and-app-shell/screenshot.png)
-
-The screenshot shows Waypoint's community overview and workspace cards.
-
-## Concept labs
-
-Labs are focused, single-page demonstrations for exploring a specific React concept through a working example. They complement the numbered notes and larger practice apps.
-
-### 01 - JSX Rendering Lab
-
-An interactive single-page demo that shows JSX structure, expressions, attributes, conditional output, and list rendering. Change the sample member values and compare the live result with the JSX pattern that produced it.
-
-- Lab folder: [labs/01-jsx-rendering-lab/](labs/01-jsx-rendering-lab/)
-- Lab README: [labs/01-jsx-rendering-lab/README.md](labs/01-jsx-rendering-lab/README.md)
-- Production URL: [https://01-jsx-rendering-lab.vercel.app](https://01-jsx-rendering-lab.vercel.app)
-
-![JSX Rendering Lab](labs/01-jsx-rendering-lab/screenshot.png)
-
-The screenshot shows the lab introduction and the start of its interactive JSX render studio.
-
 ## Repository layout
 
 ```text
 react/
 ├── README.md
-├── notes/
-│   ├── 001-react-introduction-and-first-app.md
-│   ├── 002-set-up-a-react-development-environment.md
-│   └── ...
-├── labs/
-│   └── 01-jsx-rendering-lab/
-│       ├── README.md
-│       └── src/
-└── projects/
-    └── 01-react-foundations-playground/
-        ├── README.md
-        ├── screenshot.png
-        └── src/
+└── notes/
+    ├── 001-react-introduction-and-first-app.md
+    ├── 002-set-up-a-react-development-environment.md
+    └── ...
 ```
 
-Each lesson is one numbered Markdown file under `notes/`. Explanations, code examples, and small exercises belong in the relevant lesson. Each app has a numbered folder under `projects/` with its own source, screenshots, and beginner-friendly README. Each focused demonstration has a numbered folder under `labs/` with its source and a README describing the concept and how to explore it.
-
+Each lesson is one numbered Markdown file under `notes/`. Explanations, examples, and practice tasks belong in the relevant lesson. A multi-page React Lab is planned to provide working demonstrations and guided exercises alongside the notes.
 ## License
 
 This learning material is available under the MIT License. See [LICENSE](LICENSE).
