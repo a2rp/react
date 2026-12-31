@@ -1,8 +1,8 @@
-﻿# React Notes and Projects
+﻿# React Notes, Projects, and Labs
 
-A beginner-friendly guide to learning React through clear explanations, original examples, and short practice tasks. The 57 lessons move from the first React render to forms, hooks, data loading, testing, accessibility, and production concepts.
+A beginner-friendly guide to learning React through clear explanations, original examples, and short practice tasks. The 57 lessons move from the first React render to forms, hooks, data loading, testing, accessibility, and production concepts. Focused concept labs let you isolate and try one React idea at a time.
 
-This repository keeps the learning notes and complete practice apps together. The numbered lessons live in `notes/`, and realistic React applications live in `projects/` so you can study a concept and then see related ideas working in a full interface.
+This repository keeps learning notes, complete practice apps, and focused concept demos together. The numbered lessons live in `notes/`, realistic React applications live in `projects/`, and short interactive demonstrations live in `labs/`.
 
 ## Start here
 
@@ -199,6 +199,21 @@ A multi-route community operations workspace for small teams. Open community spa
 
 The screenshot shows Waypoint's community overview and workspace cards.
 
+## Concept labs
+
+Labs are focused, single-page demonstrations for exploring a specific React concept through a working example. They complement the numbered notes and larger practice apps.
+
+### 01 - JSX Rendering Lab
+
+An interactive single-page demo that shows JSX structure, expressions, attributes, conditional output, and list rendering. Change the sample member values and compare the live result with the JSX pattern that produced it.
+
+- Lab folder: [labs/01-jsx-rendering-lab/](labs/01-jsx-rendering-lab/)
+- Lab README: [labs/01-jsx-rendering-lab/README.md](labs/01-jsx-rendering-lab/README.md)
+
+![JSX Rendering Lab](labs/01-jsx-rendering-lab/screenshot.png)
+
+The screenshot shows the lab introduction and the start of its interactive JSX render studio.
+
 ## Repository layout
 
 ```text
@@ -208,6 +223,10 @@ react/
 │   ├── 001-react-introduction-and-first-app.md
 │   ├── 002-set-up-a-react-development-environment.md
 │   └── ...
+├── labs/
+│   └── 01-jsx-rendering-lab/
+│       ├── README.md
+│       └── src/
 └── projects/
     └── 01-react-foundations-playground/
         ├── README.md
@@ -215,7 +234,7 @@ react/
         └── src/
 ```
 
-Each lesson is one numbered Markdown file under `notes/`. Explanations, code examples, and small exercises belong in the relevant lesson. Each app has a numbered folder under `projects/` with its own source, screenshots, and beginner-friendly README.
+Each lesson is one numbered Markdown file under `notes/`. Explanations, code examples, and small exercises belong in the relevant lesson. Each app has a numbered folder under `projects/` with its own source, screenshots, and beginner-friendly README. Each focused demonstration has a numbered folder under `labs/` with its source and a README describing the concept and how to explore it.
 
 ## License
 
