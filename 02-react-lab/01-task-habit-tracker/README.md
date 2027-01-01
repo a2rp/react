@@ -96,4 +96,13 @@ npm run build
 
 The current representative screenshot is also available as [`screenshot.png`](screenshot.png) for the parent React learning README.
 
-Deployment is pending Vercel CLI authentication. No production URL is available yet.
+## Deploy to Vercel
+
+This app is configured with [`vercel.json`](vercel.json) to build with `npm run build` and serve the generated `dist` directory. From this project folder, authenticate with Vercel and deploy:
+
+```bash
+npx vercel login
+npx vercel --prod
+```
+
+The first deployment links this folder to a Vercel project. The app has one route, so it does not need a client-side route rewrite. A production URL will be added here after the first authenticated deployment.

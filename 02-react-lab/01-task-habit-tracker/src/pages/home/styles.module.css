@@ -31,6 +31,11 @@
     outline-offset: 3px;
 }
 
+.appShell :is(input, select, textarea):focus-visible {
+    outline: none;
+    box-shadow: none;
+}
+
 .siteHeader {
     position: sticky;
     z-index: 20;
