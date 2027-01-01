@@ -20,6 +20,7 @@ The second completed project is Current, a weather and currency dashboard. It co
 
 - Project folder: [`02-react-lab/02-weather-currency-dashboard`](02-react-lab/02-weather-currency-dashboard/)
 - Project README: [`02-react-lab/02-weather-currency-dashboard/README.md`](02-react-lab/02-weather-currency-dashboard/README.md)
+- Production URL: [https://02-weather-currency-dashboard.vercel.app](https://02-weather-currency-dashboard.vercel.app). The public stable URL is ready; preview deployments remain protected.
 
 ## Start here
 

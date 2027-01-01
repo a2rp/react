@@ -2,6 +2,13 @@
 
 Current is a responsive React dashboard for learners and everyday users who want a quick city forecast, favorite places, and a recent currency reference rate in one place. Its weather and conversion workflows show how a React app coordinates with external services while keeping loading, empty, error, and retry states understandable.
 
+## Project links
+
+- Production URL: [https://02-weather-currency-dashboard.vercel.app](https://02-weather-currency-dashboard.vercel.app)
+- Project folder: [02-react-lab/02-weather-currency-dashboard](./)
+- Project README: [02-react-lab/02-weather-currency-dashboard/README.md](README.md)
+- In-app beginner guide: [Project guide](https://02-weather-currency-dashboard.vercel.app/#project-guide)
+
 ## Sections
 
 This is a single-page app with in-page sections, not separate routes.
@@ -74,4 +81,4 @@ The screenshots below show the responsive interface and its retry feedback. The 
 
 ## Deployment
 
-Deployment is pending Vercel CLI authentication. No production URL is listed until a deployment has succeeded and its public access has been verified.
+The production project is named `02-weather-currency-dashboard`. Its stable production URL is listed above. Standard Protection is enabled, and the stable URL was verified with an unauthenticated HTTP request.
