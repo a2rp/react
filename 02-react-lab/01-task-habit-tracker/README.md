@@ -102,7 +102,8 @@ This app is configured with [`vercel.json`](vercel.json) to build with `npm run 
 
 ```bash
 npx vercel login
+npx vercel link
 npx vercel --prod
 ```
 
-The first deployment links this folder to a Vercel project. The app has one route, so it does not need a client-side route rewrite. A production URL will be added here after the first authenticated deployment.
+The Vercel project is named `01-task-habit-tracker`. It has one route, so it does not need a client-side route rewrite. The production deployment is [https://01-task-habit-tracker.vercel.app](https://01-task-habit-tracker.vercel.app). The deployment is ready, but this Vercel project currently requires Vercel authentication to view it. Automatic deployment on GitHub pushes is not connected yet; Vercel's GitHub integration must be installed for the repository.
