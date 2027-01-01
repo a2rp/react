@@ -10,6 +10,7 @@ This repository contains numbered React learning lessons in `01-notes/` and comp
 - [`02-react-lab/02-weather-currency-dashboard`](02-react-lab/02-weather-currency-dashboard/) | [`02-react-lab/02-weather-currency-dashboard/README.md`](02-react-lab/02-weather-currency-dashboard/README.md) | [Production URL](https://02-weather-currency-dashboard.vercel.app)
 - [`02-react-lab/03-ecommerce-storefront`](02-react-lab/03-ecommerce-storefront/) | [`02-react-lab/03-ecommerce-storefront/README.md`](02-react-lab/03-ecommerce-storefront/README.md) | [Production URL](https://03-ecommerce-storefront.vercel.app)
 - [`02-react-lab/04-collaborative-kanban`](02-react-lab/04-collaborative-kanban/) | [`02-react-lab/04-collaborative-kanban/README.md`](02-react-lab/04-collaborative-kanban/README.md) | [Production URL](https://04-collaborative-kanban.vercel.app)
+- [`02-react-lab/05-analytics-data-grid`](02-react-lab/05-analytics-data-grid/) | [`02-react-lab/05-analytics-data-grid/README.md`](02-react-lab/05-analytics-data-grid/README.md) | [Production URL](https://05-analytics-data-grid.vercel.app)
 
 ## React apps
 
@@ -29,6 +30,10 @@ The third completed project is Still & Form, a multi-step e-commerce storefront 
 The fourth completed project is Daymark Board, a collaborative Kanban learning demo. It covers normalized reducer state, drag and keyboard movement, dialogs with focus management, Undo and Redo, and a simulated local teammate feed.
 
 ![Daymark Board Kanban workspace](02-react-lab/04-collaborative-kanban/screenshot.png)
+
+The fifth completed project is Signal Analytics, an analytics workspace with URL-backed filters, cached server-style pagination, record details, CSV export, and a lazy revenue chart.
+
+![Signal Analytics data grid](02-react-lab/05-analytics-data-grid/screenshot.png)
 
 ## Start here
 

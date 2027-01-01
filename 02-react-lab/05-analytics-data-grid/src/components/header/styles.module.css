@@ -1,0 +1,10 @@
+.header { position: sticky; z-index: 10; top: 0; border-bottom: 1px solid var(--line); background: #0d1014ed; backdrop-filter: blur(16px); }
+.inner { display: flex; width: min(100% - 44px, 1320px); min-height: 66px; align-items: center; gap: 26px; margin: 0 auto; }
+.brand { display: inline-flex; flex: 0 0 auto; align-items: center; gap: 10px; color: var(--text); font-weight: 700; text-decoration: none; }
+.brand img { width: 35px; height: 35px; object-fit: contain; }
+.navigation { display: flex; align-items: center; gap: 5px; }
+.navigation a, .reference { display: inline-flex; align-items: center; gap: 7px; padding: 9px 11px; border-radius: 8px; color: var(--muted); font-size: .82rem; text-decoration: none; transition: color 150ms ease, background 150ms ease, box-shadow 150ms ease; }
+.navigation a:hover, .reference:hover { color: var(--text); background: #1a222b; box-shadow: 0 3px 12px #0004; }
+.navigation .active { color: var(--text); background: #182331; }
+.reference { margin-left: auto; color: #8ea1b3; font-size: .75rem; }
+@media (max-width: 620px) { .inner { width: calc(100% - 28px); min-height: 60px; gap: 10px; } .brand { gap: 7px; font-size: .86rem; } .brand img { width: 30px; height: 30px; } .navigation { margin-left: auto; } .navigation a { padding: 8px; font-size: .75rem; } .reference { display: none; } }

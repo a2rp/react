@@ -1,0 +1,2 @@
+/* theme.css - asks native browser controls to use the app's dark color scheme. */
+:root { color-scheme: dark; }

@@ -1,0 +1,9 @@
+.card { min-width: 0; padding: 19px 20px; border: 1px solid var(--line); border-radius: 13px; background: var(--surface); transition: border-color 180ms ease, box-shadow 180ms ease; }
+.card:hover { border-color: #334253; box-shadow: 0 8px 24px #02050945; }
+.topline { display: flex; justify-content: space-between; align-items: center; color: var(--muted); font-size: .83rem; }
+.topline svg { color: var(--accent); font-size: 1.1rem; }
+.card strong { display: block; margin: 13px 0 5px; color: var(--text); font-size: clamp(1.35rem, 2vw, 1.8rem); letter-spacing: -.04em; }
+.card small { color: var(--muted); font-size: .78rem; }
+.green .topline svg { color: #61d6ad; }
+.purple .topline svg { color: #ad9bff; }
+.orange .topline svg { color: #ffba72; }
