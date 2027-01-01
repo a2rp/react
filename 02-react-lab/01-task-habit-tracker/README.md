@@ -7,7 +7,7 @@ Daymark is a single-page task and habit tracker for one person who wants a clear
 - React learning notes: [`01-notes/`](../../01-notes/)
 - Production URL: [https://01-task-habit-tracker.vercel.app](https://01-task-habit-tracker.vercel.app)
 
-This is a frontend learning demo. It has no user accounts, server, remote API, reminders, or cross-device sync. Tasks and habits are stored in the current browser's local storage. The production deployment currently requires Vercel authentication, so visitors must be signed in to view it.
+This is a frontend learning demo. It has no user accounts, server, remote API, reminders, or cross-device sync. Tasks and habits are stored in the current browser's local storage.
 
 ## Routes and sections
 
@@ -90,20 +90,3 @@ The seven utility tests cover task validation, combined filters, sorting, due da
 ![Daymark project guide on mobile](screenshots/mobile-guide.png)
 
 The representative image is also available at [`02-react-lab/01-task-habit-tracker/screenshot.png`](screenshot.png) for the parent React README.
-
-## Vercel deployment
-
-The app's [`vercel.json`](vercel.json) sets `npm run build` as the build command and `dist` as the output directory. The deployed project is named `01-task-habit-tracker`.
-
-- Production URL: [https://01-task-habit-tracker.vercel.app](https://01-task-habit-tracker.vercel.app)
-- Vercel project dashboard: [01-task-habit-tracker](https://vercel.com/ashish-ranjans-projects-07143906/01-task-habit-tracker)
-- Deployment status: production deployment is ready. Vercel authentication is currently required to view it.
-- Automatic GitHub deployments: not connected. The GitHub integration is not installed for this repository.
-
-To deploy from this folder with the Vercel CLI:
-
-```bash
-npx vercel login
-npx vercel link
-npx vercel --prod
-```
