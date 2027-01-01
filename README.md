@@ -28,7 +28,7 @@ The third completed project is Still & Form, a multi-step e-commerce storefront 
 
 - Project folder: [`02-react-lab/03-ecommerce-storefront`](02-react-lab/03-ecommerce-storefront/)
 - Project README: [`02-react-lab/03-ecommerce-storefront/README.md`](02-react-lab/03-ecommerce-storefront/README.md)
-- Production URL: Deployment pending Vercel CLI setup and authentication.
+- Production URL: [https://03-ecommerce-storefront.vercel.app](https://03-ecommerce-storefront.vercel.app). The stable production URL is public; preview deployments are protected with Vercel Authentication.
 
 ## Start here
 

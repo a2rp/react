@@ -7,7 +7,7 @@ Still & Form is a small, responsive sample shop for people learning how a React 
 - Project folder: [`02-react-lab/03-ecommerce-storefront`](./)
 - Project README: [`02-react-lab/03-ecommerce-storefront/README.md`](./README.md)
 - In-app beginner guide: open **Our approach** in the header or visit `/guide`.
-- Production URL: Deployment pending Vercel CLI setup and authentication.
+- Production URL: [https://03-ecommerce-storefront.vercel.app](https://03-ecommerce-storefront.vercel.app). The stable production URL is public; preview deployments are protected with Vercel Authentication.
 
 ## Routes and shopper workflow
 
@@ -54,7 +54,8 @@ Still & Form is a small, responsive sample shop for people learning how a React 
 - `src/data/products.js` is the sample catalog source.
 - `src/config.js` holds the storefront name, description, and shared brand asset paths.
 - `src/pages/guide/index.jsx` and its CSS module make the beginner guide part of the app.
-- `eslint.config.js` defines lint checks; `vercel.json` supports client-side route fallback if deployed later.
+- `eslint.config.js` defines lint checks; `vercel.json` configures client-side route fallback on Vercel. Production builds run `npm run build` and publish `dist`.
+- Vercel project: `03-ecommerce-storefront`. Production uses the stable URL above, while preview deployments use Standard Vercel Authentication. GitHub automatic deployments are not connected.
 - The project uses the same MIT license as the parent React repository.
 
 ## Screenshots
@@ -102,4 +103,4 @@ npm run preview
 
 This project is a frontend learning demo, not a production store. Products and prices are sample data. It has no backend, inventory service, user accounts, tax calculation, email delivery, real shipping label, or payment integration. Delivery details and the mock order remain in the current browser session, and no card details are collected.
 
-Production deployment is pending Vercel CLI setup and authentication. The project changes are not committed or pushed yet.
+The production deployment is ready and the stable URL is publicly accessible. Preview deployments use Standard Vercel Authentication. Deployment was made with the Vercel CLI; GitHub automatic deployments are not connected.
