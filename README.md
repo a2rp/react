@@ -2,7 +2,7 @@
 
 A beginner-friendly guide to learning React through clear explanations, original examples, and short practice tasks. The 57 lessons move from the first React render to forms, hooks, data loading, testing, accessibility, and production concepts.
 
-This repository contains numbered React learning lessons in `01-notes/` and eight independent React apps in `02-react-lab/`. The apps provide practical projects alongside the beginner-friendly notes.
+This repository contains numbered React learning lessons in `01-notes/` and the completed Daymark app in `02-react-lab/`. Each other React Lab project stays local until it is complete and ready to publish.
 
 ## React apps
 
@@ -123,16 +123,9 @@ react/
     │   ├── README.md
     │   ├── screenshot.png
     │   └── src/
-    ├── 02-weather-currency-dashboard/
-    ├── 03-ecommerce-storefront/
-    ├── 04-collaborative-kanban/
-    ├── 05-analytics-data-grid/
-    ├── 06-design-system-markdown-playground/
-    ├── 07-social-feed-publishing-platform/
-    └── 08-production-quality-testing-typescript/
 ```
 
-Each lesson is one numbered Markdown file under `01-notes/`. Explanations, examples, and practice tasks belong in the relevant lesson. Each numbered folder under `02-react-lab/` is an independent app with its own source, README, screenshots, and deployment.
+Each lesson is one numbered Markdown file under `01-notes/`. Explanations, examples, and practice tasks belong in the relevant lesson. Each completed numbered folder under `02-react-lab/` is an independent app with its own source, README, screenshots, and deployment.
 
 ## License
 
