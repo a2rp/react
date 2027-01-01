@@ -1,4 +1,4 @@
-# 07 — Full-Stack Social Feed & Publishing Platform
+# 07 - Full-Stack Social Feed & Publishing Platform
 
 ## Project overview
 

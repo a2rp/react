@@ -1,4 +1,4 @@
-# 02 — Live Weather & Currency Dashboard
+# 02 - Live Weather & Currency Dashboard
 
 ## Project overview
 

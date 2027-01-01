@@ -1,4 +1,4 @@
-# 03 — Multi-Step E-Commerce Storefront
+# 03 - Multi-Step E-Commerce Storefront
 
 ## Project overview
 
@@ -26,12 +26,12 @@ Build a realistic storefront with a catalog, product details, a persistent cart,
 
 ## Suggested route map
 
-- `/` — product catalog.
-- `/products/:productId` — product detail.
-- `/cart` — cart review.
-- `/checkout/shipping` — shipping form.
-- `/checkout/review` — order review.
-- `/checkout/complete` — simulated confirmation.
+- `/` - product catalog.
+- `/products/:productId` - product detail.
+- `/cart` - cart review.
+- `/checkout/shipping` - shipping form.
+- `/checkout/review` - order review.
+- `/checkout/complete` - simulated confirmation.
 
 ## Build sequence
 

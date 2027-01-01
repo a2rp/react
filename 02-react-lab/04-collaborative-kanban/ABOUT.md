@@ -1,4 +1,4 @@
-# 04 — Real-Time Collaborative Kanban Board
+# 04 - Real-Time Collaborative Kanban Board
 
 ## Project overview
 

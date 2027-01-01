@@ -1,4 +1,4 @@
-# 08 — Production Quality: TypeScript, Testing & CI/CD
+# 08 - Production Quality: TypeScript, Testing & CI/CD
 
 ## Project overview
 

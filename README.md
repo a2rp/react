@@ -12,7 +12,7 @@ The first completed project is Daymark, a single-page task and habit tracker. It
 
 - Project folder: [`02-react-lab/01-task-habit-tracker`](02-react-lab/01-task-habit-tracker/)
 - Project README: [`02-react-lab/01-task-habit-tracker/README.md`](02-react-lab/01-task-habit-tracker/README.md)
-- Production deployment: pending Vercel CLI authentication.
+- Production URL: [https://01-task-habit-tracker.vercel.app](https://01-task-habit-tracker.vercel.app). The deployment is ready and currently requires Vercel authentication.
 
 ## Start here
 

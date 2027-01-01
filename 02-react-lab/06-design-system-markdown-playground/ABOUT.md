@@ -1,4 +1,4 @@
-# 06 — Accessible Design System & Markdown Playground
+# 06 - Accessible Design System & Markdown Playground
 
 ## Project overview
 

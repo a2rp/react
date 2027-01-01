@@ -1,4 +1,4 @@
-# 05 — Enterprise Analytics & Data Grid Explorer
+# 05 - Enterprise Analytics & Data Grid Explorer
 
 ## Project overview
 
