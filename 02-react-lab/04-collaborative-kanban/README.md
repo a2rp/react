@@ -1,5 +1,11 @@
 # Daymark Board
 
+- Production URL: [https://04-collaborative-kanban.vercel.app](https://04-collaborative-kanban.vercel.app)
+- Project folder: [`02-react-lab/04-collaborative-kanban`](./)
+- Project README: [`02-react-lab/04-collaborative-kanban/README.md`](README.md)
+
+The stable production URL returned HTTP 200 without authentication. Vercel Standard Protection keeps preview deployment URLs protected.
+
 Daymark Board is a local-first Kanban demo for a small team planning a product launch. It gives people a clear way to record work, assign an owner, set a due date, and move tasks through stages. The project also makes the React state transitions behind those workflows easy to inspect.
 
 ## Routes
@@ -76,10 +82,3 @@ npm run build
 - `src/components/boardDialogs/` contains portal dialogs and focus handling.
 - `src/data/` contains sample board data, the reducer, and the local mock feed.
 - `src/hooks/useBoardHistory.js` connects reducer transitions to bounded Undo and Redo history.
-
-## Deployment and repository
-
-The public stable production URL is [https://04-collaborative-kanban.vercel.app](https://04-collaborative-kanban.vercel.app). The production URL was checked with an unauthenticated HTTP request and returned status 200. Vercel Standard Protection keeps preview deployment URLs protected.
-
-- Project folder: [`02-react-lab/04-collaborative-kanban`](./)
-- Project README: [`02-react-lab/04-collaborative-kanban/README.md`](README.md)

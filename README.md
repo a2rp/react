@@ -4,39 +4,32 @@ A beginner-friendly guide to learning React through clear explanations, original
 
 This repository contains numbered React learning lessons in `01-notes/` and completed apps in `02-react-lab/`. Other React Lab projects stay local until each is complete and ready to publish.
 
+## Project links
+
+- [`02-react-lab/01-task-habit-tracker`](02-react-lab/01-task-habit-tracker/) | [`02-react-lab/01-task-habit-tracker/README.md`](02-react-lab/01-task-habit-tracker/README.md) | [Production URL](https://01-task-habit-tracker.vercel.app)
+- [`02-react-lab/02-weather-currency-dashboard`](02-react-lab/02-weather-currency-dashboard/) | [`02-react-lab/02-weather-currency-dashboard/README.md`](02-react-lab/02-weather-currency-dashboard/README.md) | [Production URL](https://02-weather-currency-dashboard.vercel.app)
+- [`02-react-lab/03-ecommerce-storefront`](02-react-lab/03-ecommerce-storefront/) | [`02-react-lab/03-ecommerce-storefront/README.md`](02-react-lab/03-ecommerce-storefront/README.md) | [Production URL](https://03-ecommerce-storefront.vercel.app)
+- [`02-react-lab/04-collaborative-kanban`](02-react-lab/04-collaborative-kanban/) | [`02-react-lab/04-collaborative-kanban/README.md`](02-react-lab/04-collaborative-kanban/README.md) | [Production URL](https://04-collaborative-kanban.vercel.app)
+
 ## React apps
 
 The first completed project is Daymark, a single-page task and habit tracker. It demonstrates forms, controlled inputs, state updates, derived filters, reusable components, and browser storage.
 
 ![Daymark task and habit tracker](02-react-lab/01-task-habit-tracker/screenshot.png)
 
-- Project folder: [`02-react-lab/01-task-habit-tracker`](02-react-lab/01-task-habit-tracker/)
-- Project README: [`02-react-lab/01-task-habit-tracker/README.md`](02-react-lab/01-task-habit-tracker/README.md)
-- Production URL: [https://01-task-habit-tracker.vercel.app](https://01-task-habit-tracker.vercel.app). The deployment is ready and currently requires Vercel authentication.
-
 The second completed project is Current, a weather and currency dashboard. It covers async React Hooks, request cancellation, debounced search, persistent favorites, reference-rate conversion, accessible states, and responsive layouts.
 
 ![Current weather and currency dashboard](02-react-lab/02-weather-currency-dashboard/screenshot.png)
 
-- Project folder: [`02-react-lab/02-weather-currency-dashboard`](02-react-lab/02-weather-currency-dashboard/)
-- Project README: [`02-react-lab/02-weather-currency-dashboard/README.md`](02-react-lab/02-weather-currency-dashboard/README.md)
-- Production URL: [https://02-weather-currency-dashboard.vercel.app](https://02-weather-currency-dashboard.vercel.app). The public stable URL is ready; preview deployments remain protected.
 
 The third completed project is Still & Form, a multi-step e-commerce storefront demo. It demonstrates URL-backed catalog filters, reducer-driven shared cart state, local persistence, React 19 form actions, and a simulated checkout with no payment processing.
 
 ![Still & Form storefront](02-react-lab/03-ecommerce-storefront/screenshot.png)
 
-- Project folder: [`02-react-lab/03-ecommerce-storefront`](02-react-lab/03-ecommerce-storefront/)
-- Project README: [`02-react-lab/03-ecommerce-storefront/README.md`](02-react-lab/03-ecommerce-storefront/README.md)
-- Production URL: [https://03-ecommerce-storefront.vercel.app](https://03-ecommerce-storefront.vercel.app). The stable production URL is public; preview deployments are protected with Vercel Authentication.
-
 The fourth completed project is Daymark Board, a collaborative Kanban learning demo. It covers normalized reducer state, drag and keyboard movement, dialogs with focus management, Undo and Redo, and a simulated local teammate feed.
 
 ![Daymark Board Kanban workspace](02-react-lab/04-collaborative-kanban/screenshot.png)
 
-- Project folder: [`02-react-lab/04-collaborative-kanban`](02-react-lab/04-collaborative-kanban/)
-- Project README: [`02-react-lab/04-collaborative-kanban/README.md`](02-react-lab/04-collaborative-kanban/README.md)
-- Production URL: [https://04-collaborative-kanban.vercel.app](https://04-collaborative-kanban.vercel.app). The stable production URL is public; preview deployments use Vercel Standard Protection.
 ## Start here
 
 Begin with [Chapter 001 - React introduction and your first app](01-notes/001-react-introduction-and-first-app.md), then follow the numbered chapters in order. Each lesson introduces the idea, explains the example, and gives you something to try.
