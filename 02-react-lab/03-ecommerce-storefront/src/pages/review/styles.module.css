@@ -1,0 +1,156 @@
+.reviewPage {
+    padding-top: 32px;
+}
+.heading h1 {
+    margin: 8px 0 5px;
+    font-family: Georgia, serif;
+    font-size: clamp(35px, 5vw, 46px);
+    font-weight: 500;
+    letter-spacing: -0.04em;
+}
+.heading > p:last-child {
+    margin: 0;
+    color: #707269;
+}
+.reviewGrid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 22px;
+    margin-top: 28px;
+}
+.items,
+.address {
+    padding: 19px;
+    border: 1px solid #dedbd4;
+    background: #fbfaf7;
+}
+.item {
+    display: grid;
+    grid-template-columns: 62px minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 12px;
+    padding-block: 10px;
+    border-bottom: 1px solid #ebe9e2;
+}
+.item:first-child {
+    padding-top: 0;
+}
+.item:last-child {
+    padding-bottom: 0;
+    border-bottom: 0;
+}
+.item img {
+    width: 62px;
+    height: 66px;
+    object-fit: cover;
+    background: #e7e1d8;
+}
+.item > div {
+    display: grid;
+    gap: 4px;
+}
+.item strong {
+    font-family: Georgia, serif;
+    font-size: 15px;
+    font-weight: 500;
+}
+.item span {
+    color: #777970;
+    font-size: 12px;
+}
+.item b {
+    white-space: nowrap;
+    font-size: 13px;
+}
+.address {
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+    gap: 5px;
+    color: #5f6159;
+    font-size: 13px;
+}
+.address .label {
+    margin: 0 0 9px;
+    color: #71796c;
+    font-size: 10px;
+    font-weight: 750;
+    letter-spacing: 0.1em;
+}
+.address strong {
+    color: #30322d;
+}
+.address a {
+    margin-top: 12px;
+    color: #456046;
+    font-weight: 650;
+    text-underline-offset: 3px;
+}
+.totals {
+    width: min(100%, 420px);
+    margin: 22px 0 0 auto;
+}
+.totals p {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 9px 0;
+    color: #66685f;
+    font-size: 14px;
+}
+.totals strong {
+    color: #30322d;
+}
+.total {
+    padding-top: 12px;
+    border-top: 1px solid #d9d7cf;
+    font-size: 16px !important;
+}
+.error {
+    color: #9b453d;
+}
+.actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 23px;
+}
+.actions > a {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: #62645d;
+    font-size: 13px;
+    text-decoration: none;
+}
+.actions > a:hover {
+    color: #34533a;
+}
+.noPayment {
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    gap: 6px;
+    margin-top: 13px;
+    color: #74766c;
+    font-size: 11px;
+}
+@media (max-width: 640px) {
+    .reviewGrid {
+        grid-template-columns: 1fr;
+    }
+    .actions {
+        align-items: stretch;
+        flex-direction: column-reverse;
+    }
+    .actions > a {
+        min-height: 40px;
+    }
+    .actions button {
+        width: 100%;
+    }
+    .noPayment {
+        justify-content: start;
+    }
+}

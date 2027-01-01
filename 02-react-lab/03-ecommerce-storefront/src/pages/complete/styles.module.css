@@ -1,0 +1,94 @@
+.completePage {
+    display: grid;
+    min-height: 680px;
+    align-content: center;
+    justify-items: center;
+    padding: 60px 10px 90px;
+    text-align: center;
+}
+.check {
+    display: grid;
+    width: 62px;
+    height: 62px;
+    place-items: center;
+    border: 1px solid #bcc7b8;
+    border-radius: 50%;
+    background: #e7ebe3;
+    color: #456247;
+    font-size: 24px;
+}
+.eyebrow {
+    margin: 21px 0 0;
+    color: #6a7765;
+    font-size: 11px;
+    font-weight: 750;
+    letter-spacing: 0.12em;
+}
+.completePage h1 {
+    margin: 10px 0;
+    font-family: Georgia, serif;
+    font-size: clamp(44px, 7vw, 68px);
+    font-weight: 500;
+    letter-spacing: -0.055em;
+    line-height: 1.02;
+}
+.completePage h1 em {
+    color: #687a64;
+    font-weight: 400;
+}
+.message {
+    max-width: 470px;
+    color: #6c6e65;
+    line-height: 1.7;
+}
+.orderCard {
+    display: grid;
+    width: min(100%, 390px);
+    gap: 9px;
+    margin-top: 20px;
+    padding: 20px;
+    border: 1px solid #dfddd6;
+    background: #fbfaf7;
+    text-align: left;
+}
+.orderCard > span {
+    color: #777a70;
+    font-size: 10px;
+    font-weight: 750;
+    letter-spacing: 0.11em;
+}
+.orderCard > strong {
+    font-family: Georgia, serif;
+    font-size: 21px;
+    font-weight: 500;
+}
+.orderCard > div {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 5px;
+    padding-top: 10px;
+    border-top: 1px solid #e4e1da;
+    font-size: 13px;
+}
+.orderCard > div span,
+.orderCard small {
+    color: #777970;
+}
+.orderCard small {
+    font-size: 11px;
+    line-height: 1.5;
+}
+.homeLink {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 21px;
+    color: #38533c;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+}
+.homeLink:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}

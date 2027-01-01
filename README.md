@@ -22,6 +22,14 @@ The second completed project is Current, a weather and currency dashboard. It co
 - Project README: [`02-react-lab/02-weather-currency-dashboard/README.md`](02-react-lab/02-weather-currency-dashboard/README.md)
 - Production URL: [https://02-weather-currency-dashboard.vercel.app](https://02-weather-currency-dashboard.vercel.app). The public stable URL is ready; preview deployments remain protected.
 
+The third completed project is Still & Form, a multi-step e-commerce storefront demo. It demonstrates URL-backed catalog filters, reducer-driven shared cart state, local persistence, React 19 form actions, and a simulated checkout with no payment processing.
+
+![Still & Form storefront](02-react-lab/03-ecommerce-storefront/screenshot.png)
+
+- Project folder: [`02-react-lab/03-ecommerce-storefront`](02-react-lab/03-ecommerce-storefront/)
+- Project README: [`02-react-lab/03-ecommerce-storefront/README.md`](02-react-lab/03-ecommerce-storefront/README.md)
+- Production URL: Deployment pending Vercel CLI setup and authentication.
+
 ## Start here
 
 Begin with [Chapter 001 - React introduction and your first app](01-notes/001-react-introduction-and-first-app.md), then follow the numbered chapters in order. Each lesson introduces the idea, explains the example, and gives you something to try.
@@ -131,9 +139,16 @@ react/
     │   ├── README.md
     │   ├── screenshot.png
     │   └── src/
+    ├── 02-weather-currency-dashboard/
+    │   ├── README.md
+    │   └── screenshot.png
+    └── 03-ecommerce-storefront/
+        ├── README.md
+        ├── public/
+        └── src/
 ```
 
-Each lesson is one numbered Markdown file under `01-notes/`. Explanations, examples, and practice tasks belong in the relevant lesson. Each completed numbered folder under `02-react-lab/` is an independent app with its own source, README, screenshots, and deployment.
+Each lesson is one numbered Markdown file under `01-notes/`. Explanations, examples, and practice tasks belong in the relevant lesson. Each numbered folder under `02-react-lab/` is an independent app with its own source and README. Screenshots and deployment details are added when requested.
 
 ## License
 
