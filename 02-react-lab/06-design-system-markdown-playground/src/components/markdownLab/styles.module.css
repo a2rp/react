@@ -1,0 +1,254 @@
+.section {
+    display: grid;
+    gap: 1rem;
+    padding: clamp(1rem, 2.5vw, 1.6rem);
+    border: 1px solid var(--border);
+    border-radius: 1rem;
+    background: var(--surface);
+    box-shadow: var(--shadow);
+}
+
+.sectionHeading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.sectionHeading h2 {
+    margin: 0.25rem 0 0.35rem;
+    color: var(--text);
+    font-size: clamp(1.25rem, 2.4vw, 1.8rem);
+    letter-spacing: -0.035em;
+}
+
+.sectionHeading p:not(.eyebrow) {
+    margin: 0;
+    color: var(--muted);
+}
+
+.eyebrow {
+    margin: 0;
+    color: var(--accent);
+    font-size: 0.75rem;
+    font-weight: 750;
+    letter-spacing: 0.12em;
+}
+
+.toolbar,
+.settings {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.55rem;
+}
+
+.toolbar button {
+    display: inline-flex;
+    min-height: 2.6rem;
+    align-items: center;
+    justify-content: center;
+    gap: 0.45rem;
+    padding: 0.55rem 0.8rem;
+    border: 1px solid var(--accent);
+    border-radius: 0.65rem;
+    background: var(--accent);
+    color: #24170f;
+    font-size: 0.9rem;
+    font-weight: 700;
+    transition: border-color 160ms ease, background 160ms ease, box-shadow 160ms ease;
+}
+
+.toolbar button:hover {
+    border-color: color-mix(in srgb, var(--accent) 75%, var(--text));
+    background: color-mix(in srgb, var(--accent) 88%, var(--text));
+    box-shadow: 0 3px 12px rgb(0 0 0 / 10%);
+}
+
+.toolbar .secondary {
+    border-color: var(--border);
+    background: var(--surface-raised);
+    color: var(--text);
+}
+
+.toolbar .secondary:hover {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+}
+
+.toolbar button:disabled {
+    opacity: 0.65;
+}
+
+.toolbar svg {
+    width: 1rem;
+    height: 1rem;
+}
+
+.wordCount {
+    margin-left: auto;
+    color: var(--muted);
+    font-size: 0.85rem;
+}
+
+.settings {
+    justify-content: flex-start;
+    padding: 0.75rem 0;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+.checkLabel {
+    display: inline-flex;
+    min-height: 2rem;
+    align-items: center;
+    gap: 0.45rem;
+    color: var(--text);
+    font-size: 0.88rem;
+}
+
+.checkLabel input {
+    width: 1rem;
+    height: 1rem;
+    accent-color: var(--accent);
+}
+
+.renderState {
+    margin-left: auto;
+    color: var(--success);
+    font-size: 0.82rem;
+}
+
+.workspace {
+    display: grid;
+    min-width: 0;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    gap: 0.75rem;
+}
+
+.editorPane,
+.previewPane {
+    display: flex;
+    min-width: 0;
+    min-height: 32rem;
+    flex-direction: column;
+    border: 1px solid var(--border);
+    border-radius: 0.8rem;
+    background: var(--surface-raised);
+}
+
+.paneTop {
+    display: flex;
+    min-height: 2.9rem;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.55rem 0.8rem;
+    border-bottom: 1px solid var(--border);
+    color: var(--text);
+    font-size: 0.88rem;
+    font-weight: 700;
+}
+
+.paneTop span:last-child {
+    color: var(--muted);
+    font-size: 0.75rem;
+    font-weight: 500;
+}
+
+.editorPane textarea {
+    width: 100%;
+    min-height: 0;
+    flex: 1;
+    resize: vertical;
+    padding: 1rem;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    color: var(--text);
+    font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+    font-size: 0.9rem;
+    line-height: 1.65;
+    tab-size: 2;
+}
+
+.editorPane textarea:focus-visible {
+    outline-offset: -3px;
+}
+
+.editorHint {
+    margin: 0;
+    padding: 0.55rem 0.8rem;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 0.78rem;
+}
+
+.previewPane > :last-child {
+    min-height: 0;
+    flex: 1;
+    padding: 1rem;
+}
+
+.previewPending {
+    opacity: 0.68;
+}
+
+.measureNote,
+.conceptNote {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.82rem;
+}
+
+.measureNote button {
+    margin-left: 0.6rem;
+    padding: 0.25rem 0.45rem;
+    border: 1px solid var(--border);
+    border-radius: 0.4rem;
+    background: var(--surface-raised);
+    color: var(--text);
+    font-size: 0.78rem;
+    transition: border-color 150ms ease, background 150ms ease, box-shadow 150ms ease;
+}
+
+.measureNote button:hover {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+    box-shadow: 0 2px 8px rgb(0 0 0 / 8%);
+}
+
+.conceptNote code {
+    color: var(--accent);
+}
+
+@media (max-width: 850px) {
+    .workspace {
+        grid-template-columns: 1fr;
+    }
+
+    .editorPane,
+    .previewPane {
+        min-height: 24rem;
+    }
+
+    .editorPane textarea {
+        min-height: 18rem;
+    }
+}
+
+@media (max-width: 560px) {
+    .sectionHeading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .toolbar button {
+        flex: 1 1 calc(50% - 0.55rem);
+    }
+
+    .wordCount,
+    .renderState {
+        margin-left: 0;
+    }
+}

@@ -1,0 +1,87 @@
+.header {
+    position: sticky;
+    z-index: 10;
+    top: 0;
+    display: flex;
+    min-height: 4.5rem;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.75rem clamp(1rem, 4vw, 3rem);
+    border-bottom: 1px solid var(--border);
+    background: color-mix(in srgb, var(--page) 92%, transparent);
+    backdrop-filter: blur(14px);
+}
+
+.brand,
+.nav,
+.themeButton {
+    display: flex;
+    align-items: center;
+}
+
+.brand {
+    gap: 0.65rem;
+    color: var(--text);
+    font-size: 1.05rem;
+    font-weight: 750;
+    text-decoration: none;
+}
+
+.brand img {
+    flex: 0 0 auto;
+    border-radius: 0.45rem;
+    object-fit: contain;
+}
+
+.nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.35rem;
+}
+
+.nav a,
+.themeButton {
+    min-height: 2.5rem;
+    padding: 0.55rem 0.75rem;
+    border: 1px solid transparent;
+    border-radius: 0.65rem;
+    color: var(--muted);
+    font-size: 0.9rem;
+    text-decoration: none;
+    transition: color 160ms ease, border-color 160ms ease, background 160ms ease,
+        box-shadow 160ms ease;
+}
+
+.nav a:hover,
+.themeButton:hover {
+    border-color: var(--border);
+    background: var(--surface);
+    box-shadow: 0 2px 10px rgb(0 0 0 / 8%);
+    color: var(--text);
+}
+
+.themeButton {
+    gap: 0.5rem;
+    border-color: var(--border);
+    background: var(--surface);
+    color: var(--text);
+}
+
+.themeButton svg {
+    width: 1rem;
+    height: 1rem;
+}
+
+@media (max-width: 700px) {
+    .header {
+        flex-wrap: wrap;
+    }
+
+    .nav {
+        order: 3;
+        width: 100%;
+        justify-content: flex-start;
+        overflow-x: auto;
+    }
+}

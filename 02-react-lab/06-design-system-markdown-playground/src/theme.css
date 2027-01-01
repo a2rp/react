@@ -1,0 +1,30 @@
+/* theme.css - Shared design tokens for the light and dark workbench themes. */
+[data-theme="light"] {
+    color-scheme: light;
+    --page: #f6f4f0;
+    --surface: #ffffff;
+    --surface-raised: #fbfaf8;
+    --text: #24221f;
+    --muted: #6b6862;
+    --border: #dedbd5;
+    --accent: #9b5728;
+    --accent-soft: #f2e4d8;
+    --success: #2c765b;
+    --code: #f2f0ec;
+    --shadow: 0 16px 48px rgb(32 27 23 / 9%);
+}
+
+[data-theme="dark"] {
+    color-scheme: dark;
+    --page: #15130f;
+    --surface: #1d1b17;
+    --surface-raised: #24211c;
+    --text: #f2eee7;
+    --muted: #aca69b;
+    --border: #3a362f;
+    --accent: #e6a66c;
+    --accent-soft: #392a1e;
+    --success: #8bd0aa;
+    --code: #181612;
+    --shadow: 0 18px 52px rgb(0 0 0 / 24%);
+}

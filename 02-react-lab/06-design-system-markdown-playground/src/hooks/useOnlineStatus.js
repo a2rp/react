@@ -1,0 +1,20 @@
+// useOnlineStatus.js - Subscribes to browser online and offline events safely.
+import { useSyncExternalStore } from "react";
+
+const subscribe = (onChange) => {
+    window.addEventListener("online", onChange);
+    window.addEventListener("offline", onChange);
+
+    return () => {
+        window.removeEventListener("online", onChange);
+        window.removeEventListener("offline", onChange);
+    };
+};
+
+const getSnapshot = () => navigator.onLine;
+const getServerSnapshot = () => true;
+
+const useOnlineStatus = () =>
+    useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);
+
+export default useOnlineStatus;

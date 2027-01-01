@@ -11,6 +11,7 @@ This repository contains numbered React learning lessons in `01-notes/` and comp
 - [`02-react-lab/03-ecommerce-storefront`](02-react-lab/03-ecommerce-storefront/) | [`02-react-lab/03-ecommerce-storefront/README.md`](02-react-lab/03-ecommerce-storefront/README.md) | [Production URL](https://03-ecommerce-storefront.vercel.app)
 - [`02-react-lab/04-collaborative-kanban`](02-react-lab/04-collaborative-kanban/) | [`02-react-lab/04-collaborative-kanban/README.md`](02-react-lab/04-collaborative-kanban/README.md) | [Production URL](https://04-collaborative-kanban.vercel.app)
 - [`02-react-lab/05-analytics-data-grid`](02-react-lab/05-analytics-data-grid/) | [`02-react-lab/05-analytics-data-grid/README.md`](02-react-lab/05-analytics-data-grid/README.md) | [Production URL](https://05-analytics-data-grid.vercel.app)
+- [`02-react-lab/06-design-system-markdown-playground`](02-react-lab/06-design-system-markdown-playground/) | [`02-react-lab/06-design-system-markdown-playground/README.md`](02-react-lab/06-design-system-markdown-playground/README.md) | [Production URL](https://06-design-system-markdown-playgroun.vercel.app)
 
 ## React apps
 
@@ -34,6 +35,10 @@ The fourth completed project is Daymark Board, a collaborative Kanban learning d
 The fifth completed project is Signal Analytics, an analytics workspace with URL-backed filters, cached server-style pagination, record details, CSV export, and a lazy revenue chart.
 
 ![Signal Analytics data grid](02-react-lab/05-analytics-data-grid/screenshot.png)
+
+The sixth completed project is Workbench, an accessible component gallery and Markdown playground. It demonstrates sanitized GitHub Flavored Markdown, responsive deferred previews, transition status, React Profiler measurements, theme switching, reduced-motion controls, and accessible component patterns.
+
+![Workbench design system and Markdown playground](02-react-lab/06-design-system-markdown-playground/screenshot.png)
 
 ## Start here
 

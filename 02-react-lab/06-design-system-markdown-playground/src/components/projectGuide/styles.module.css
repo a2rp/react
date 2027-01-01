@@ -1,0 +1,99 @@
+.guide {
+    display: grid;
+    min-width: 0;
+    gap: 1rem;
+    scroll-margin-top: 6rem;
+}
+
+.eyebrow {
+    margin: 0;
+    color: var(--accent);
+    font-size: 0.75rem;
+    font-weight: 750;
+    letter-spacing: 0.12em;
+}
+
+.guide h2 {
+    margin: -0.8rem 0 0;
+    color: var(--text);
+    font-size: clamp(1.4rem, 2.5vw, 1.9rem);
+    letter-spacing: -0.035em;
+}
+
+.intro {
+    max-width: 78ch;
+    margin: 0;
+    color: var(--muted);
+}
+
+.guideNote,
+.coverage,
+.libraryNote {
+    min-width: 0;
+    overflow-x: auto;
+    padding: 1rem;
+    border: 1px solid var(--border);
+    border-radius: 0.85rem;
+    background: var(--surface);
+}
+
+.guideNote strong {
+    color: var(--text);
+}
+
+.guideNote p,
+.libraryNote p {
+    margin: 0.45rem 0 0;
+    color: var(--muted);
+}
+
+.coverage h3 {
+    margin: 0 0 0.75rem;
+    color: var(--text);
+    font-size: 1.05rem;
+}
+
+.tableScroll {
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+.coverage table {
+    width: 100%;
+    min-width: 48rem;
+    border-collapse: collapse;
+    font-size: 0.86rem;
+}
+
+.coverage th,
+.coverage td {
+    padding: 0.65rem;
+    border: 1px solid var(--border);
+    text-align: left;
+    vertical-align: top;
+}
+
+.coverage th {
+    background: var(--surface-raised);
+    color: var(--text);
+}
+
+.coverage td {
+    color: var(--muted);
+}
+
+.coverage td code,
+.libraryNote code {
+    color: var(--accent);
+    overflow-wrap: anywhere;
+}
+
+.libraryNote summary {
+    color: var(--text);
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.libraryNote summary:hover {
+    color: var(--accent);
+}
