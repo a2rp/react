@@ -1,8 +1,8 @@
 # Fieldnote: Social Feed and Publishing Platform
 
 - Production URL: [https://07-social-feed-publishing-platform.vercel.app](https://07-social-feed-publishing-platform.vercel.app)
-- Project folder: [`02-react-lab/07-social-feed-publishing-platform`](.)
-- Project README: [`02-react-lab/07-social-feed-publishing-platform/README.md`](README.md)
+- Project folder: [`projects/07-social-feed-publishing-platform`](.)
+- Project README: [`projects/07-social-feed-publishing-platform/README.md`](README.md)
 
 Fieldnote is a local-first publishing space for React learners. Fictional members can share useful observations, browse notes by writer or topic, leave nested replies, and react to posts. The app makes the server and client boundaries visible while keeping its demo identities and data away from real accounts or remote services.
 

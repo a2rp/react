@@ -1,8 +1,8 @@
 # Signal Analytics: Data Grid Explorer
 
 - Production URL: [https://05-analytics-data-grid.vercel.app](https://05-analytics-data-grid.vercel.app)
-- Project folder: [02-react-lab/05-analytics-data-grid](.)
-- Project README: [02-react-lab/05-analytics-data-grid/README.md](README.md)
+- Project folder: [projects/05-analytics-data-grid](.)
+- Project README: [projects/05-analytics-data-grid/README.md](README.md)
 
 Signal Analytics is a frontend learning app for exploring campaign performance in a compact analytics workspace. It is aimed at React learners and product analysts who want to study filtering, pagination, sorting, cached data, and shareable reports. The main workflow is to narrow the sample data, inspect a row, and export the visible records.
 

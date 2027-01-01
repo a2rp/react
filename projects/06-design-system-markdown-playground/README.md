@@ -1,8 +1,8 @@
 # Workbench: Accessible Design System and Markdown Playground
 
 - Production URL: [https://06-design-system-markdown-playgroun.vercel.app](https://06-design-system-markdown-playgroun.vercel.app)
-- Project folder: [02-react-lab/06-design-system-markdown-playground](.)
-- Project README: [02-react-lab/06-design-system-markdown-playground/README.md](README.md)
+- Project folder: [projects/06-design-system-markdown-playground](.)
+- Project README: [projects/06-design-system-markdown-playground/README.md](README.md)
 
 Workbench is a browser-only workspace for React learners and interface builders. It pairs a small accessible component gallery with a Markdown editor so users can explore reusable controls and watch a formatted preview respond to edits. A generated long document makes React's urgent and lower-priority rendering behavior easier to observe.
 

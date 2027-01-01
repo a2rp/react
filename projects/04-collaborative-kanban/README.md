@@ -1,8 +1,8 @@
 # Daymark Board
 
 - Production URL: [https://04-collaborative-kanban.vercel.app](https://04-collaborative-kanban.vercel.app)
-- Project folder: [`02-react-lab/04-collaborative-kanban`](./)
-- Project README: [`02-react-lab/04-collaborative-kanban/README.md`](README.md)
+- Project folder: [`projects/04-collaborative-kanban`](./)
+- Project README: [`projects/04-collaborative-kanban/README.md`](README.md)
 
 The stable production URL returned HTTP 200 without authentication. Vercel Standard Protection keeps preview deployment URLs protected.
 

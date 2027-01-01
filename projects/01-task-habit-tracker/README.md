@@ -2,9 +2,9 @@
 
 Daymark is a single-page task and habit tracker for one person who wants a clear place to plan next steps and keep steady routines. It brings task details, due dates, filters, and a seven-day habit history into one focused workspace.
 
-- Project folder: [`02-react-lab/01-task-habit-tracker`](./)
-- Project README: [`02-react-lab/01-task-habit-tracker/README.md`](./README.md)
-- React learning notes: [`01-notes/`](../../01-notes/)
+- Project folder: [`projects/01-task-habit-tracker`](./)
+- Project README: [`projects/01-task-habit-tracker/README.md`](./README.md)
+- React learning notes: [`notes/`](../../notes/)
 - Production URL: [https://01-task-habit-tracker.vercel.app](https://01-task-habit-tracker.vercel.app)
 
 This is a frontend learning demo. It has no user accounts, server, remote API, reminders, or cross-device sync. Tasks and habits are stored in the current browser's local storage.
@@ -89,4 +89,4 @@ The seven utility tests cover task validation, combined filters, sorting, due da
 
 ![Daymark project guide on mobile](screenshots/mobile-guide.png)
 
-The representative image is also available at [`02-react-lab/01-task-habit-tracker/screenshot.png`](screenshot.png) for the parent React README.
+The representative image is also available at [`projects/01-task-habit-tracker/screenshot.png`](screenshot.png) for the parent React README.

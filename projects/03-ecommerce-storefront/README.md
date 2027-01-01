@@ -4,8 +4,8 @@ Still & Form is a small, responsive sample shop for people learning how a React 
 
 ## Project links
 
-- Project folder: [`02-react-lab/03-ecommerce-storefront`](./)
-- Project README: [`02-react-lab/03-ecommerce-storefront/README.md`](./README.md)
+- Project folder: [`projects/03-ecommerce-storefront`](./)
+- Project README: [`projects/03-ecommerce-storefront/README.md`](./README.md)
 - In-app beginner guide: open **Our approach** in the header or visit `/guide`.
 - Production URL: [https://03-ecommerce-storefront.vercel.app](https://03-ecommerce-storefront.vercel.app). The stable production URL is public; preview deployments are protected with Vercel Authentication.
 

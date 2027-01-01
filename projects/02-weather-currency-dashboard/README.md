@@ -5,8 +5,8 @@ Current is a responsive React dashboard for learners and everyday users who want
 ## Project links
 
 - Production URL: [https://02-weather-currency-dashboard.vercel.app](https://02-weather-currency-dashboard.vercel.app)
-- Project folder: [02-react-lab/02-weather-currency-dashboard](./)
-- Project README: [02-react-lab/02-weather-currency-dashboard/README.md](README.md)
+- Project folder: [projects/02-weather-currency-dashboard](./)
+- Project README: [projects/02-weather-currency-dashboard/README.md](README.md)
 - In-app beginner guide: [Project guide](https://02-weather-currency-dashboard.vercel.app/#project-guide)
 
 ## Sections
