@@ -2,7 +2,7 @@
 
 A beginner-friendly guide to learning React through clear explanations, original examples, and short practice tasks. The 57 lessons move from the first React render to forms, hooks, data loading, testing, accessibility, and production concepts.
 
-This repository contains numbered React learning lessons in `01-notes/` and the completed Daymark app in `02-react-lab/`. Each other React Lab project stays local until it is complete and ready to publish.
+This repository contains numbered React learning lessons in `01-notes/` and completed apps in `02-react-lab/`. Other React Lab projects stay local until each is complete and ready to publish.
 
 ## React apps
 
@@ -13,6 +13,13 @@ The first completed project is Daymark, a single-page task and habit tracker. It
 - Project folder: [`02-react-lab/01-task-habit-tracker`](02-react-lab/01-task-habit-tracker/)
 - Project README: [`02-react-lab/01-task-habit-tracker/README.md`](02-react-lab/01-task-habit-tracker/README.md)
 - Production URL: [https://01-task-habit-tracker.vercel.app](https://01-task-habit-tracker.vercel.app). The deployment is ready and currently requires Vercel authentication.
+
+The second completed project is Current, a weather and currency dashboard. It covers async React Hooks, request cancellation, debounced search, persistent favorites, reference-rate conversion, accessible states, and responsive layouts.
+
+![Current weather and currency dashboard](02-react-lab/02-weather-currency-dashboard/screenshot.png)
+
+- Project folder: [`02-react-lab/02-weather-currency-dashboard`](02-react-lab/02-weather-currency-dashboard/)
+- Project README: [`02-react-lab/02-weather-currency-dashboard/README.md`](02-react-lab/02-weather-currency-dashboard/README.md)
 
 ## Start here
 

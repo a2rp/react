@@ -1,0 +1,132 @@
+.guide {
+    scroll-margin-top: 6rem;
+    padding-top: 1rem;
+}
+
+.guideIntro {
+    max-width: 49rem;
+    margin-bottom: 1.1rem;
+}
+
+.eyebrow {
+    color: #67847b;
+    font-size: 0.66rem;
+    font-weight: 750;
+    letter-spacing: 0.14em;
+}
+
+.guideIntro h2 {
+    margin: 0.28rem 0 0;
+    color: #1b363e;
+    font-size: clamp(1.3rem, 2.8vw, 1.8rem);
+    letter-spacing: -0.045em;
+}
+
+.guideIntro p,
+.sources p {
+    margin: 0.5rem 0 0;
+    color: #6e7f79;
+    font-size: 0.86rem;
+    line-height: 1.7;
+}
+
+.coverageGrid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.8rem;
+}
+
+.coverageCard {
+    min-height: 11.5rem;
+    padding: 1rem;
+    border: 1px solid #d9e4df;
+    border-radius: 0.85rem;
+    background: rgba(255, 255, 255, 0.75);
+    transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.coverageCard:hover {
+    border-color: #b6cec3;
+    box-shadow: 0 0.45rem 1.2rem rgba(29, 71, 65, 0.07);
+}
+
+.coverageNumber {
+    color: #478579;
+    font-size: 0.68rem;
+    font-weight: 750;
+    letter-spacing: 0.1em;
+}
+
+.coverageCard h3 {
+    margin: 0.4rem 0;
+    color: #29464a;
+    font-size: 0.9rem;
+}
+
+.coverageCard p {
+    margin: 0;
+    color: #6e7e78;
+    font-size: 0.74rem;
+    line-height: 1.65;
+}
+
+.sources {
+    margin-top: 0.9rem;
+    padding: 1rem 1.1rem;
+    border: 1px solid #d9e4df;
+    border-radius: 0.85rem;
+    background: #edf4f0;
+}
+
+.sources h3 {
+    margin: 0;
+    color: #29464a;
+    font-size: 0.9rem;
+}
+
+.sources p {
+    margin-top: 0.35rem;
+    font-size: 0.77rem;
+}
+
+.sourceLinks {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+    margin-top: 0.7rem;
+}
+
+.sourceLinks a {
+    color: #26746c;
+    font-size: 0.74rem;
+    font-weight: 650;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.15em;
+}
+
+.sourceLinks a:hover,
+.sourceLinks a:focus-visible {
+    color: #164e4a;
+}
+
+@media (max-width: 850px) {
+    .coverageGrid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 560px) {
+    .coverageGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .coverageCard {
+        min-height: 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .coverageCard {
+        transition: none;
+    }
+}
