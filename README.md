@@ -1,4 +1,4 @@
-﻿# React Learning Notes
+# React Learning Notes
 
 A beginner-friendly guide to learning React through clear explanations, original examples, and short practice tasks. The 57 lessons move from the first React render to forms, hooks, data loading, testing, accessibility, and production concepts.
 
@@ -30,6 +30,13 @@ The third completed project is Still & Form, a multi-step e-commerce storefront 
 - Project README: [`02-react-lab/03-ecommerce-storefront/README.md`](02-react-lab/03-ecommerce-storefront/README.md)
 - Production URL: [https://03-ecommerce-storefront.vercel.app](https://03-ecommerce-storefront.vercel.app). The stable production URL is public; preview deployments are protected with Vercel Authentication.
 
+The fourth completed project is Daymark Board, a collaborative Kanban learning demo. It covers normalized reducer state, drag and keyboard movement, dialogs with focus management, Undo and Redo, and a simulated local teammate feed.
+
+![Daymark Board Kanban workspace](02-react-lab/04-collaborative-kanban/screenshot.png)
+
+- Project folder: [`02-react-lab/04-collaborative-kanban`](02-react-lab/04-collaborative-kanban/)
+- Project README: [`02-react-lab/04-collaborative-kanban/README.md`](02-react-lab/04-collaborative-kanban/README.md)
+- Production URL: [https://04-collaborative-kanban.vercel.app](https://04-collaborative-kanban.vercel.app). The stable production URL is public; preview deployments use Vercel Standard Protection.
 ## Start here
 
 Begin with [Chapter 001 - React introduction and your first app](01-notes/001-react-introduction-and-first-app.md), then follow the numbered chapters in order. Each lesson introduces the idea, explains the example, and gives you something to try.
@@ -142,13 +149,19 @@ react/
     ├── 02-weather-currency-dashboard/
     │   ├── README.md
     │   └── screenshot.png
-    └── 03-ecommerce-storefront/
+    ├── 03-ecommerce-storefront/
+    │   ├── README.md
+    │   ├── public/
+    │   └── src/
+    └── 04-collaborative-kanban/
         ├── README.md
+        ├── screenshot.png
+        ├── screenshots/
         ├── public/
         └── src/
 ```
 
-Each lesson is one numbered Markdown file under `01-notes/`. Explanations, examples, and practice tasks belong in the relevant lesson. Each numbered folder under `02-react-lab/` is an independent app with its own source and README. Screenshots and deployment details are added when requested.
+Each lesson is one numbered Markdown file under `01-notes/`. Explanations, examples, and practice tasks belong in the relevant lesson. Each numbered folder under `02-react-lab/` is an independent app with its own source and README. Completed projects include their app README, a representative screenshot, and verified deployment details.
 
 ## License
 
