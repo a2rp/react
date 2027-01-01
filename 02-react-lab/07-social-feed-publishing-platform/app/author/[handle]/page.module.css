@@ -1,0 +1,103 @@
+.main {
+    width: min(100%, 65rem);
+    margin: 0 auto;
+    padding: 2rem clamp(1rem, 4vw, 3rem) 4rem;
+}
+
+.back {
+    color: var(--muted);
+    font-size: 0.82rem;
+    text-decoration: none;
+}
+
+.back:hover {
+    color: var(--accent);
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+}
+
+.profile {
+    display: grid;
+    grid-template-columns: 6rem minmax(0, 1fr);
+    gap: 1.3rem;
+    margin: 1.5rem 0 2.5rem;
+    padding: clamp(1.2rem, 3vw, 2rem);
+    border: 1px solid var(--line);
+    border-radius: 1rem;
+    background: var(--surface);
+}
+
+.profile > img {
+    width: 6rem;
+    height: 6rem;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.eyebrow {
+    margin: 0 0 0.3rem;
+    color: var(--warm);
+    font-size: 0.66rem;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+}
+
+.profile h1 {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2rem, 5vw, 3.4rem);
+    font-weight: 500;
+    letter-spacing: -0.05em;
+    line-height: 1.05;
+}
+
+.role {
+    margin: 0.3rem 0;
+    color: var(--accent);
+    font-size: 0.82rem;
+    font-weight: 700;
+}
+
+.bio {
+    max-width: 45rem;
+    margin: 0.55rem 0 0;
+    color: var(--muted);
+}
+
+.notes h2 {
+    margin: 0 0 0.9rem;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.75rem;
+    letter-spacing: -0.04em;
+}
+
+.statsSpinner {
+    display: block;
+    width: 1.3rem;
+    height: 1.3rem;
+    margin-top: 0.6rem;
+    border: 2px solid var(--line);
+    border-top-color: var(--accent);
+    border-radius: 50%;
+    animation: spin 700ms linear infinite;
+}
+
+.loading {
+    width: 2rem;
+    height: 2rem;
+    margin: 2rem auto;
+    border: 2px solid var(--line);
+    border-top-color: var(--accent);
+    border-radius: 50%;
+    animation: spin 700ms linear infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+@media (max-width: 520px) {
+    .profile {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,111 @@
+.main {
+    width: min(100%, 76rem);
+    margin: 0 auto;
+    padding: 2rem clamp(1rem, 4vw, 3rem) 4rem;
+}
+
+.back {
+    color: var(--muted);
+    font-size: 0.82rem;
+    text-decoration: none;
+}
+
+.back:hover {
+    color: var(--accent);
+    text-decoration: underline;
+}
+
+.heading {
+    display: grid;
+    gap: 0.45rem;
+    margin: 2rem 0 1.4rem;
+}
+
+.heading > p {
+    margin: 0;
+    color: var(--warm);
+    font-size: 0.68rem;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+}
+
+.heading h1 {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2.5rem, 6vw, 4.3rem);
+    font-weight: 500;
+    letter-spacing: -0.06em;
+    line-height: 1.05;
+}
+
+.heading > span {
+    max-width: 58rem;
+    color: var(--muted);
+}
+
+.intro,
+.card,
+.map {
+    margin: 0 0 1rem;
+    padding: clamp(1.1rem, 2.5vw, 1.7rem);
+    border: 1px solid var(--line);
+    border-radius: 1rem;
+    background: var(--surface);
+}
+
+.intro h2,
+.card h2,
+.map h2 {
+    margin: 0 0 0.6rem;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.45rem;
+    letter-spacing: -0.035em;
+}
+
+.intro p,
+.card p {
+    max-width: 78ch;
+    margin: 0;
+    color: var(--muted);
+}
+
+.card ol {
+    display: grid;
+    gap: 0.55rem;
+    margin: 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+}
+
+.tableWrap {
+    overflow-x: auto;
+}
+
+.tableWrap table {
+    width: 100%;
+    min-width: 56rem;
+    border-collapse: collapse;
+    font-size: 0.79rem;
+}
+
+.tableWrap th,
+.tableWrap td {
+    padding: 0.7rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+}
+
+.tableWrap th {
+    background: var(--surface-raised);
+    color: var(--ink);
+}
+
+.tableWrap td {
+    color: var(--muted);
+}
+
+.tableWrap code {
+    color: var(--accent);
+    overflow-wrap: anywhere;
+}

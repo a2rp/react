@@ -1,0 +1,10 @@
+.stats {
+    margin: 0.65rem 0 0;
+    color: var(--muted);
+    font-size: 0.8rem;
+}
+
+.stats span {
+    padding: 0 0.25rem;
+    color: var(--warm);
+}

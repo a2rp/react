@@ -12,6 +12,7 @@ This repository contains numbered React learning lessons in `01-notes/` and comp
 - [`02-react-lab/04-collaborative-kanban`](02-react-lab/04-collaborative-kanban/) | [`02-react-lab/04-collaborative-kanban/README.md`](02-react-lab/04-collaborative-kanban/README.md) | [Production URL](https://04-collaborative-kanban.vercel.app)
 - [`02-react-lab/05-analytics-data-grid`](02-react-lab/05-analytics-data-grid/) | [`02-react-lab/05-analytics-data-grid/README.md`](02-react-lab/05-analytics-data-grid/README.md) | [Production URL](https://05-analytics-data-grid.vercel.app)
 - [`02-react-lab/06-design-system-markdown-playground`](02-react-lab/06-design-system-markdown-playground/) | [`02-react-lab/06-design-system-markdown-playground/README.md`](02-react-lab/06-design-system-markdown-playground/README.md) | [Production URL](https://06-design-system-markdown-playgroun.vercel.app)
+- [`02-react-lab/07-social-feed-publishing-platform`](02-react-lab/07-social-feed-publishing-platform/) | [`02-react-lab/07-social-feed-publishing-platform/README.md`](02-react-lab/07-social-feed-publishing-platform/README.md) | [Production URL](https://07-social-feed-publishing-platform.vercel.app)
 
 ## React apps
 
@@ -39,6 +40,10 @@ The fifth completed project is Signal Analytics, an analytics workspace with URL
 The sixth completed project is Workbench, an accessible component gallery and Markdown playground. It demonstrates sanitized GitHub Flavored Markdown, responsive deferred previews, transition status, React Profiler measurements, theme switching, reduced-motion controls, and accessible component patterns.
 
 ![Workbench design system and Markdown playground](02-react-lab/06-design-system-markdown-playground/screenshot.png)
+
+The seventh completed project is Fieldnote, a social publishing platform for fictional demo members. It covers streamed Next.js routes, server actions, ownership checks, optimistic reactions, threaded replies, and demo data that uses temporary per-instance storage on Vercel.
+
+![Fieldnote social feed publishing platform](02-react-lab/07-social-feed-publishing-platform/screenshot.png)
 
 ## Start here
 
