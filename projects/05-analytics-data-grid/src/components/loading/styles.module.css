@@ -1,4 +1,0 @@
-.wrapper { position: fixed; z-index: 50; inset: 0; display: grid; place-items: center; pointer-events: none; }
-.spinner { width: 29px; height: 29px; border: 3px solid #36424e; border-top-color: #72baff; border-radius: 50%; animation: spin .8s linear infinite; }
-@keyframes spin { to { transform: rotate(360deg); } }
-@media (prefers-reduced-motion: reduce) { .spinner { animation-duration: 1.8s; } }
