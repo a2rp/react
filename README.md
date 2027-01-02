@@ -4,7 +4,7 @@
 
 Beginner-friendly React learning notes with 57 lessons, JavaScript examples, practical exercises, and explanations covering components, state, routing, data loading, testing, accessibility, and production concepts.
 
-This repository contains the numbered lessons in "lessons/".
+This repository contains the numbered lessons in `lessons/`.
 
 ## Start here
 
@@ -103,7 +103,7 @@ Follow the chapters in order on your first pass. Later, use the course contents 
 
 ## Repository layout
 
-The numbered lesson files live directly in "lessons/". Start with Lesson 001 and use the linked course contents above to jump to a topic.
+The numbered lesson files live directly in `lessons/`. Start with Lesson 001 and use the linked course contents above to jump to a topic.
 
 ## License
 
